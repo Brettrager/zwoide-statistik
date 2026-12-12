@@ -30,5 +30,6 @@
     "alert_window_min": 10,
     "until_hour": 24
   },
-  "past_leagues": []
+  "past_leagues": [],
+  "player_positions": {}
 }

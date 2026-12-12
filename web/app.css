@@ -2,7 +2,7 @@
   color-scheme: light;
   --bg: #f4f6fa; --surface: #ffffff; --surface-2: #f0f3f8; --line: #e1e6ee; --grid: #eceff4;
   --text: #191919; --text-2: #5f6673; --text-3: #8a909b;
-  --brand: #14305e; --brand-2: #1f4b8f; --accent: #257de0; --on-brand: #ffffff;
+  --brand: #18407c; --brand-2: #2a5aa8; --accent: #257de0; --on-brand: #ffffff;
   --s1: #257de0; --s2: #f47230; --s3: #00b894;          /* Tor / Gehalten / Fehlwurf, us / opponent */
   --ink-lo: var(--text); --ink-hi: #ffffff;
   --seq-0: #eef4fc; --seq-1: #cce3fd; --seq-2: #9dc8f7; --seq-3: #6aabf1; --seq-4: #338ced; --seq-5: #2370cd; --seq-6: #0f4a96;
@@ -15,7 +15,7 @@
     color-scheme: dark;
     --bg: #111317; --surface: #1a1d23; --surface-2: #22262d; --line: #2e333b; --grid: #282c33;
     --text: #efefef; --text-2: #a7adb7; --text-3: #7d838d;
-    --brand: #0f2448; --brand-2: #2a5aa8; --accent: #338ced;
+    --brand: #122f5c; --brand-2: #2a5aa8; --accent: #338ced;
     --s1: #338ced; --s2: #e76624; --s3: #00a888;
     --ink-lo: #ffffff; --ink-hi: #10233f;
     --seq-0: #1c2633; --seq-1: #0e3d7e; --seq-2: #1757ac; --seq-3: #2370cd; --seq-4: #338ced; --seq-5: #6aabf1; --seq-6: #b6d5f8;
@@ -38,7 +38,8 @@ h1 { font-size: 1.5rem; } h2 { font-size: 1.15rem; } h3 { font-size: 1rem; }
 .top-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; gap: .75rem; padding: .5rem 1rem; }
 .brand { display: flex; align-items: center; gap: .5rem; color: #fff; font-weight: 700; font-size: 1.1rem; }
 .brand:hover { text-decoration: none; }
-.logo { width: 30px; height: 30px; border-radius: 8px; background: #fff; color: var(--brand); display: grid; place-items: center; font-weight: 800; }
+.logo { width: 34px; height: 34px; border-radius: 9px; background: #fff; display: grid; place-items: center; }
+.logo img { height: 28px; width: auto; display: block; }
 .nav { display: flex; gap: .25rem; flex: 1; overflow-x: auto; scrollbar-width: none; }
 .nav::-webkit-scrollbar { display: none; }
 .nav a { color: rgba(255,255,255,.82); padding: .45rem .7rem; border-radius: 8px; white-space: nowrap; font-weight: 500; }
