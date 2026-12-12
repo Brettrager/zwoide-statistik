@@ -1,0 +1,181 @@
+{
+ "positions": {
+  "LA": [
+   2,
+   2,
+   0
+  ],
+  "RL": [
+   8,
+   3,
+   1
+  ],
+  "RM": [
+   2,
+   1,
+   0
+  ],
+  "RR": [
+   6,
+   1,
+   2
+  ],
+  "RA": [
+   6,
+   3,
+   0
+  ],
+  "KM": [
+   2,
+   0,
+   0
+  ],
+  "GS": [
+   6,
+   3,
+   1
+  ],
+  "7m": [
+   5,
+   0,
+   0
+  ]
+ },
+ "team": {
+  "tf": 8,
+  "bg": 16
+ },
+ "keepers": [
+  {
+   "name": "Janis Goretzki",
+   "short": "Janis",
+   "cats": {
+    "Außen": [
+     2,
+     0
+    ],
+    "Rückraum": [
+     3,
+     3
+    ],
+    "Frei": [
+     7,
+     1
+    ],
+    "7m": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Florian Krahl",
+   "short": "Flo",
+   "cats": {
+    "Außen": [
+     1,
+     2
+    ],
+    "Rückraum": [
+     2,
+     6
+    ],
+    "Frei": [
+     12,
+     1
+    ],
+    "7m": [
+     0,
+     0
+    ]
+   }
+  }
+ ],
+ "players": {
+  "Nikita Drozd": {
+   "saved": 0,
+   "miss": 1,
+   "tf": 0,
+   "bg": 1
+  },
+  "Max Dengler": {
+   "saved": 1,
+   "miss": 0,
+   "tf": 2,
+   "bg": 1
+  },
+  "Benjamin Traub": {
+   "saved": 3,
+   "miss": 0,
+   "tf": 1,
+   "bg": 1
+  },
+  "Jim Weinacht": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 2,
+   "bg": 3
+  },
+  "Marvin Wohlfahrt": {
+   "saved": 1,
+   "miss": 1,
+   "tf": 1,
+   "bg": 1
+  },
+  "Micha Roth": {
+   "saved": 0,
+   "miss": 1,
+   "tf": 0,
+   "bg": 4
+  },
+  "Tom Langner": {
+   "saved": 3,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Tom Unterberg": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 1
+  },
+  "Luca Ricking": {
+   "saved": 2,
+   "miss": 0,
+   "tf": 1,
+   "bg": 2
+  },
+  "Janis Goretzki": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 1,
+   "bg": 0
+  },
+  "Florian Krahl": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Matthias Rinker": {
+   "saved": 0,
+   "miss": 1,
+   "tf": 0,
+   "bg": 1
+  },
+  "Jan Rixe": {
+   "saved": 0,
+   "miss": 1,
+   "tf": 0,
+   "bg": 1
+  }
+ },
+ "complete": {
+  "team": true,
+  "players": true
+ },
+ "key": "9679311",
+ "source": "Excel 2627-09",
+ "updated": "2026-12-12T09:21:21+01:00"
+}

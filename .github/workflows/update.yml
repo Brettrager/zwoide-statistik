@@ -1,0 +1,81 @@
+name: Update & deploy
+
+on:
+  schedule:
+    - cron: "*/5 8-23 * * *"   # report check (gate below decides; ~10 s when no game is due)
+    - cron: "30 5 * * 1"       # Monday fallback: full rebuild
+  push:
+    branches: [main]
+    paths: ["data/manual/**", "data/history/**", "web/**", "build.py", "config.json", ".github/workflows/**"]
+  workflow_dispatch:           # "Run workflow" button
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  gate:
+    if: github.event_name == 'schedule' && github.event.schedule == '*/5 8-23 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+      alert: ${{ steps.check.outputs.alert }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            due_check.py
+            config.json
+            data/schedule.json
+            data/reports
+      - id: check
+        run: python3 due_check.py --config config.json --cache data/reports
+      - name: Failsafe - no match report 2.5 h after kickoff
+        if: steps.check.outputs.alert == 'true'
+        run: |
+          echo "::error::No match report 2.5 hours after kickoff. Checking hourly until midnight; Monday run is the fallback."
+          exit 1
+
+  build:
+    needs: gate
+    if: ${{ !cancelled() && (needs.gate.result == 'skipped' || needs.gate.outputs.run == 'true') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: build
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Brettrager/handballstatistik
+          path: hs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Build site
+        run: python build.py --hs hs --out _site
+      - name: Save report cache and schedule
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/reports data/schedule.json
+          if git diff --cached --quiet; then
+            echo "Nothing new"
+          else
+            git commit -m "Update reports and schedule"
+            git pull --rebase --autostash
+            git push
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4

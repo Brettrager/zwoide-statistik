@@ -1,0 +1,193 @@
+{
+ "positions": {
+  "LA": [
+   4,
+   0,
+   0
+  ],
+  "RL": [
+   9,
+   2,
+   2
+  ],
+  "RM": [
+   6,
+   0,
+   2
+  ],
+  "RR": [
+   2,
+   2,
+   0
+  ],
+  "RA": [
+   3,
+   1,
+   0
+  ],
+  "KM": [
+   0,
+   0,
+   0
+  ],
+  "GS": [
+   4,
+   0,
+   4
+  ],
+  "7m": [
+   3,
+   0,
+   0
+  ]
+ },
+ "team": {
+  "tf": 15,
+  "bg": 13
+ },
+ "keepers": [
+  {
+   "name": "Janis Goretzki",
+   "short": "Janis",
+   "cats": {
+    "Außen": [
+     4,
+     3
+    ],
+    "Rückraum": [
+     2,
+     6
+    ],
+    "Frei": [
+     5,
+     3
+    ],
+    "7m": [
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Florian Krahl",
+   "short": "Flo",
+   "cats": {
+    "Außen": [
+     5,
+     2
+    ],
+    "Rückraum": [
+     3,
+     2
+    ],
+    "Frei": [
+     5,
+     0
+    ],
+    "7m": [
+     2,
+     0
+    ]
+   }
+  }
+ ],
+ "players": {
+  "Nikita Drozd": {
+   "saved": 1,
+   "miss": 0,
+   "tf": 0,
+   "bg": 1
+  },
+  "Daniel Hirsch": {
+   "saved": 0,
+   "miss": 1,
+   "tf": 0,
+   "bg": 1
+  },
+  "Max Dengler": {
+   "saved": 0,
+   "miss": 1,
+   "tf": 1,
+   "bg": 1
+  },
+  "Kevin Traub": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Benjamin Traub": {
+   "saved": 2,
+   "miss": 0,
+   "tf": 1,
+   "bg": 1
+  },
+  "Marvin Wohlfahrt": {
+   "saved": 2,
+   "miss": 0,
+   "tf": 3,
+   "bg": 0
+  },
+  "Micha Roth": {
+   "saved": 0,
+   "miss": 2,
+   "tf": 3,
+   "bg": 2
+  },
+  "Tom Langner": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Tom Unterberg": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Luca Ricking": {
+   "saved": 0,
+   "miss": 1,
+   "tf": 2,
+   "bg": 0
+  },
+  "Janis Goretzki": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Yannik Spindler": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Florian Krahl": {
+   "saved": 0,
+   "miss": 2,
+   "tf": 0,
+   "bg": 0
+  },
+  "Elias Zinßer": {
+   "saved": 0,
+   "miss": 1,
+   "tf": 1,
+   "bg": 0
+  },
+  "Jan Rixe": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 2
+  }
+ },
+ "complete": {
+  "team": true,
+  "players": true
+ },
+ "key": "9679271",
+ "source": "Excel 2627-10",
+ "updated": "2026-12-12T09:21:21+01:00"
+}

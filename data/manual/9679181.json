@@ -1,0 +1,175 @@
+{
+ "positions": {
+  "LA": [
+   2,
+   2,
+   0
+  ],
+  "RL": [
+   7,
+   2,
+   2
+  ],
+  "RM": [
+   4,
+   5,
+   6
+  ],
+  "RR": [
+   1,
+   1,
+   1
+  ],
+  "RA": [
+   2,
+   1,
+   2
+  ],
+  "KM": [
+   1,
+   0,
+   0
+  ],
+  "GS": [
+   2,
+   0,
+   0
+  ],
+  "7m": [
+   3,
+   0,
+   0
+  ]
+ },
+ "team": {
+  "tf": 13,
+  "bg": 4
+ },
+ "keepers": [
+  {
+   "name": "Lars Knauseder",
+   "short": "Lars",
+   "cats": {
+    "Außen": [
+     2,
+     5
+    ],
+    "Rückraum": [
+     9,
+     3
+    ],
+    "Frei": [
+     10,
+     5
+    ],
+    "7m": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Florian Krahl",
+   "short": "Flo",
+   "cats": {
+    "Außen": [
+     1,
+     1
+    ],
+    "Rückraum": [
+     4,
+     0
+    ],
+    "Frei": [
+     5,
+     0
+    ],
+    "7m": [
+     1,
+     0
+    ]
+   }
+  }
+ ],
+ "players": {
+  "Nikita Drozd": {
+   "saved": 1,
+   "miss": 2,
+   "tf": 1,
+   "bg": 1
+  },
+  "Daniel Hirsch": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Max Dengler": {
+   "saved": 2,
+   "miss": 2,
+   "tf": 4,
+   "bg": 1
+  },
+  "Kevin Traub": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Benjamin Traub": {
+   "saved": 1,
+   "miss": 0,
+   "tf": 2,
+   "bg": 0
+  },
+  "Lars Knauseder": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Jim Weinacht": {
+   "saved": 2,
+   "miss": 1,
+   "tf": 4,
+   "bg": 0
+  },
+  "Micha Roth": {
+   "saved": 1,
+   "miss": 1,
+   "tf": 1,
+   "bg": 0
+  },
+  "Tom Unterberg": {
+   "saved": 2,
+   "miss": 2,
+   "tf": 0,
+   "bg": 0
+  },
+  "Florian Krahl": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Elias Dengler": {
+   "saved": 1,
+   "miss": 0,
+   "tf": 0,
+   "bg": 1
+  },
+  "Konstantin Weissert": {
+   "saved": 1,
+   "miss": 3,
+   "tf": 1,
+   "bg": 1
+  }
+ },
+ "complete": {
+  "team": true,
+  "players": true
+ },
+ "key": "9679181",
+ "source": "Excel 2627-05",
+ "updated": "2026-12-12T09:21:21+01:00"
+}

@@ -1,0 +1,6751 @@
+{
+ "season": "2024/25",
+ "source": "2026-12-12_Statistik Zwoide.xlsx",
+ "games": [
+  {
+   "key": "2425-01",
+   "season": "2024/25",
+   "round": 1,
+   "date": null,
+   "time": null,
+   "home": false,
+   "opp": "SG Schorndorf 2",
+   "goals": 26,
+   "against": 26,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Konstantin Weissert",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Moritz Stetter",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Marvin Wohlfahrt",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Florian Krahl",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Micha Härdter",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 3,
+     "dis": 1,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Philipp Rose",
+     "no": "",
+     "goals": 9,
+     "m7g": 6,
+     "m7a": 7,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Yannik Spindler",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 2,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Heinze",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     4,
+     1,
+     0
+    ],
+    "RL": [
+     6,
+     3,
+     0
+    ],
+    "RM": [
+     2,
+     0,
+     2
+    ],
+    "RR": [
+     4,
+     1,
+     2
+    ],
+    "RA": [
+     0,
+     1,
+     1
+    ],
+    "KM": [
+     0,
+     0,
+     1
+    ],
+    "GS": [
+     4,
+     1,
+     0
+    ],
+    "7m": [
+     6,
+     0,
+     1
+    ]
+   },
+   "team": {
+    "tf": 10,
+    "bg": 11
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       5,
+       1
+      ],
+      "Rückraum": [
+       6,
+       7
+      ],
+      "Frei": [
+       11,
+       4
+      ],
+      "7m": [
+       3,
+       1
+      ]
+     }
+    },
+    {
+     "name": "Florian Krahl",
+     "short": "Flo",
+     "cats": {
+      "Außen": [
+       0,
+       0
+      ],
+      "Rückraum": [
+       0,
+       0
+      ],
+      "Frei": [
+       0,
+       0
+      ],
+      "7m": [
+       1,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-02",
+   "season": "2024/25",
+   "round": 2,
+   "date": null,
+   "time": null,
+   "home": false,
+   "opp": "TSV Schmiden 3",
+   "goals": 23,
+   "against": 26,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Moritz Stetter",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 8,
+     "m7g": 7,
+     "m7a": 9,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Marvin Wohlfahrt",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Florian Krahl",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Micha Härdter",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Philipp Rose",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 2,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     3,
+     3,
+     1
+    ],
+    "RL": [
+     1,
+     1,
+     2
+    ],
+    "RM": [
+     5,
+     5,
+     1
+    ],
+    "RR": [
+     1,
+     2,
+     0
+    ],
+    "RA": [
+     3,
+     1,
+     0
+    ],
+    "KM": [
+     1,
+     0,
+     0
+    ],
+    "GS": [
+     2,
+     0,
+     0
+    ],
+    "7m": [
+     7,
+     2,
+     0
+    ]
+   },
+   "team": {
+    "tf": 8,
+    "bg": 7
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       5,
+       4
+      ],
+      "Rückraum": [
+       5,
+       2
+      ],
+      "Frei": [
+       11,
+       4
+      ],
+      "7m": [
+       3,
+       2
+      ]
+     }
+    },
+    {
+     "name": "Florian Krahl",
+     "short": "Flo",
+     "cats": {
+      "Außen": [
+       0,
+       0
+      ],
+      "Rückraum": [
+       0,
+       0
+      ],
+      "Frei": [
+       1,
+       0
+      ],
+      "7m": [
+       1,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-03",
+   "season": "2024/25",
+   "round": 3,
+   "date": null,
+   "time": null,
+   "home": true,
+   "opp": "SV Stuttgarter Kickers",
+   "goals": 32,
+   "against": 30,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Moritz Stetter",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 9,
+     "m7g": 5,
+     "m7a": 6,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 5,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 9,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 2,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Marvin Wohlfahrt",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Florian Krahl",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Micha Härdter",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Philipp Rose",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     4,
+     1,
+     2
+    ],
+    "RL": [
+     5,
+     0,
+     2
+    ],
+    "RM": [
+     10,
+     3,
+     0
+    ],
+    "RR": [
+     4,
+     3,
+     1
+    ],
+    "RA": [
+     0,
+     4,
+     1
+    ],
+    "KM": [
+     0,
+     0,
+     0
+    ],
+    "GS": [
+     4,
+     0,
+     0
+    ],
+    "7m": [
+     5,
+     1,
+     0
+    ]
+   },
+   "team": {
+    "tf": 12,
+    "bg": 12
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       2,
+       3
+      ],
+      "Rückraum": [
+       7,
+       7
+      ],
+      "Frei": [
+       10,
+       3
+      ],
+      "7m": [
+       1,
+       0
+      ]
+     }
+    },
+    {
+     "name": "Florian Krahl",
+     "short": "Flo",
+     "cats": {
+      "Außen": [
+       0,
+       4
+      ],
+      "Rückraum": [
+       6,
+       2
+      ],
+      "Frei": [
+       3,
+       0
+      ],
+      "7m": [
+       1,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-04",
+   "season": "2024/25",
+   "round": 4,
+   "date": null,
+   "time": null,
+   "home": false,
+   "opp": "TSF Welzheim",
+   "goals": 25,
+   "against": 25,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Moritz Stetter",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 9,
+     "m7g": 4,
+     "m7a": 6,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 2,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Marvin Wohlfahrt",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Florian Krahl",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Micha Härdter",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Philipp Rose",
+     "no": "",
+     "goals": 6,
+     "m7g": 3,
+     "m7a": 3,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     2,
+     1,
+     1
+    ],
+    "RL": [
+     6,
+     2,
+     0
+    ],
+    "RM": [
+     4,
+     1,
+     1
+    ],
+    "RR": [
+     0,
+     1,
+     0
+    ],
+    "RA": [
+     0,
+     1,
+     2
+    ],
+    "KM": [
+     1,
+     2,
+     0
+    ],
+    "GS": [
+     5,
+     1,
+     1
+    ],
+    "7m": [
+     7,
+     2,
+     0
+    ]
+   },
+   "team": {
+    "tf": 10,
+    "bg": 10
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       2,
+       2
+      ],
+      "Rückraum": [
+       2,
+       4
+      ],
+      "Frei": [
+       11,
+       3
+      ],
+      "7m": [
+       2,
+       0
+      ]
+     }
+    },
+    {
+     "name": "Florian Krahl",
+     "short": "Flo",
+     "cats": {
+      "Außen": [
+       0,
+       0
+      ],
+      "Rückraum": [
+       6,
+       0
+      ],
+      "Frei": [
+       2,
+       0
+      ],
+      "7m": [
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-05",
+   "season": "2024/25",
+   "round": 5,
+   "date": null,
+   "time": null,
+   "home": true,
+   "opp": "VfL Waiblingen 3",
+   "goals": 37,
+   "against": 28,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Moritz Stetter",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 4,
+     "m7g": 3,
+     "m7a": 4,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Kevin Traub",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 1,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 7,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 6,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Florian Krahl",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Micha Härdter",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 6,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Heinze",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     5,
+     1,
+     3
+    ],
+    "RL": [
+     7,
+     1,
+     1
+    ],
+    "RM": [
+     3,
+     0,
+     0
+    ],
+    "RR": [
+     4,
+     0,
+     2
+    ],
+    "RA": [
+     2,
+     1,
+     1
+    ],
+    "KM": [
+     3,
+     1,
+     0
+    ],
+    "GS": [
+     10,
+     3,
+     0
+    ],
+    "7m": [
+     3,
+     1,
+     1
+    ]
+   },
+   "team": {
+    "tf": 19,
+    "bg": 20
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       1,
+       1
+      ],
+      "Rückraum": [
+       6,
+       6
+      ],
+      "Frei": [
+       8,
+       3
+      ],
+      "7m": [
+       2,
+       0
+      ]
+     }
+    },
+    {
+     "name": "Florian Krahl",
+     "short": "Flo",
+     "cats": {
+      "Außen": [
+       1,
+       1
+      ],
+      "Rückraum": [
+       2,
+       1
+      ],
+      "Frei": [
+       7,
+       0
+      ],
+      "7m": [
+       1,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-06",
+   "season": "2024/25",
+   "round": 6,
+   "date": null,
+   "time": null,
+   "home": false,
+   "opp": "SC Korb",
+   "goals": 25,
+   "against": 22,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nico Bretträger",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Moritz Stetter",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 7,
+     "m7g": 4,
+     "m7a": 4,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Florian Krahl",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Micha Härdter",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Heinze",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Bastian Maichle",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jakob Mühlpointner",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     5,
+     1,
+     2
+    ],
+    "RL": [
+     3,
+     0,
+     0
+    ],
+    "RM": [
+     5,
+     2,
+     0
+    ],
+    "RR": [
+     3,
+     1,
+     0
+    ],
+    "RA": [
+     2,
+     2,
+     2
+    ],
+    "KM": [
+     1,
+     0,
+     0
+    ],
+    "GS": [
+     2,
+     1,
+     0
+    ],
+    "7m": [
+     4,
+     0,
+     0
+    ]
+   },
+   "team": {
+    "tf": 9,
+    "bg": 10
+   },
+   "keepers": [
+    {
+     "name": "Florian Krahl",
+     "short": "Flo",
+     "cats": {
+      "Außen": [
+       1,
+       1
+      ],
+      "Rückraum": [
+       5,
+       2
+      ],
+      "Frei": [
+       5,
+       1
+      ],
+      "7m": [
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "name": "Nico Bretträger",
+     "short": "Nico",
+     "cats": {
+      "Außen": [
+       0,
+       1
+      ],
+      "Rückraum": [
+       4,
+       3
+      ],
+      "Frei": [
+       6,
+       1
+      ],
+      "7m": [
+       1,
+       1
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-07",
+   "season": "2024/25",
+   "round": 7,
+   "date": null,
+   "time": null,
+   "home": true,
+   "opp": "Hbi Weilimdorf/Feuerbach",
+   "goals": 37,
+   "against": 27,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 2,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 10,
+     "m7g": 3,
+     "m7a": 5,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Marvin Wohlfahrt",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Florian Krahl",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Micha Härdter",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Philipp Rose",
+     "no": "",
+     "goals": 5,
+     "m7g": 3,
+     "m7a": 3,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jakob Mühlpointner",
+     "no": "",
+     "goals": 6,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Nils Pathenschneider",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     5,
+     0,
+     0
+    ],
+    "RL": [
+     5,
+     2,
+     1
+    ],
+    "RM": [
+     7,
+     0,
+     2
+    ],
+    "RR": [
+     2,
+     0,
+     1
+    ],
+    "RA": [
+     2,
+     1,
+     0
+    ],
+    "KM": [
+     1,
+     0,
+     0
+    ],
+    "GS": [
+     9,
+     1,
+     1
+    ],
+    "7m": [
+     6,
+     2,
+     0
+    ]
+   },
+   "team": {
+    "tf": 16,
+    "bg": 14
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       1,
+       0
+      ],
+      "Rückraum": [
+       3,
+       1
+      ],
+      "Frei": [
+       5,
+       3
+      ],
+      "7m": [
+       1,
+       0
+      ]
+     }
+    },
+    {
+     "name": "Florian Krahl",
+     "short": "Flo",
+     "cats": {
+      "Außen": [
+       3,
+       3
+      ],
+      "Rückraum": [
+       6,
+       6
+      ],
+      "Frei": [
+       7,
+       0
+      ],
+      "7m": [
+       1,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-08",
+   "season": "2024/25",
+   "round": 8,
+   "date": null,
+   "time": null,
+   "home": false,
+   "opp": "HSV Stammheim/Zuffenhausen",
+   "goals": 29,
+   "against": 27,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 6,
+     "m7g": 3,
+     "m7a": 3,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Marvin Wohlfahrt",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Florian Krahl",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Micha Härdter",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Yannik Spindler",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 4,
+     "m7g": 1,
+     "m7a": 2,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Heinze",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     7,
+     1,
+     1
+    ],
+    "RL": [
+     4,
+     0,
+     1
+    ],
+    "RM": [
+     4,
+     1,
+     3
+    ],
+    "RR": [
+     6,
+     0,
+     1
+    ],
+    "RA": [
+     2,
+     0,
+     2
+    ],
+    "KM": [
+     0,
+     0,
+     0
+    ],
+    "GS": [
+     2,
+     0,
+     1
+    ],
+    "7m": [
+     4,
+     1,
+     0
+    ]
+   },
+   "team": {
+    "tf": 21,
+    "bg": 7
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       1,
+       6
+      ],
+      "Rückraum": [
+       0,
+       4
+      ],
+      "Frei": [
+       12,
+       3
+      ],
+      "7m": [
+       1,
+       2
+      ]
+     }
+    },
+    {
+     "name": "Florian Krahl",
+     "short": "Flo",
+     "cats": {
+      "Außen": [
+       5,
+       4
+      ],
+      "Rückraum": [
+       0,
+       0
+      ],
+      "Frei": [
+       8,
+       1
+      ],
+      "7m": [
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-09",
+   "season": "2024/25",
+   "round": 9,
+   "date": null,
+   "time": null,
+   "home": false,
+   "opp": "HSG Ca-Mü-Max",
+   "goals": 27,
+   "against": 25,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nico Bretträger",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Moritz Stetter",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 9,
+     "m7g": 3,
+     "m7a": 3,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Marvin Wohlfahrt",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Micha Härdter",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Philipp Rose",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Heinze",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     0,
+     0,
+     1
+    ],
+    "RL": [
+     6,
+     2,
+     3
+    ],
+    "RM": [
+     5,
+     1,
+     3
+    ],
+    "RR": [
+     1,
+     0,
+     2
+    ],
+    "RA": [
+     1,
+     3,
+     1
+    ],
+    "KM": [
+     3,
+     0,
+     1
+    ],
+    "GS": [
+     8,
+     1,
+     0
+    ],
+    "7m": [
+     3,
+     0,
+     0
+    ]
+   },
+   "team": {
+    "tf": 11,
+    "bg": 16
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       6,
+       5
+      ],
+      "Rückraum": [
+       3,
+       2
+      ],
+      "Frei": [
+       10,
+       3
+      ],
+      "7m": [
+       0,
+       1
+      ]
+     }
+    },
+    {
+     "name": "Nico Bretträger",
+     "short": "Nico",
+     "cats": {
+      "Außen": [
+       0,
+       0
+      ],
+      "Rückraum": [
+       2,
+       2
+      ],
+      "Frei": [
+       4,
+       0
+      ],
+      "7m": [
+       0,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-10",
+   "season": "2024/25",
+   "round": 10,
+   "date": null,
+   "time": null,
+   "home": true,
+   "opp": "TV Bittenfeld 4",
+   "goals": 34,
+   "against": 30,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nico Bretträger",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Moritz Stetter",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 13,
+     "m7g": 7,
+     "m7a": 9,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Marvin Wohlfahrt",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Philipp Rose",
+     "no": "",
+     "goals": 5,
+     "m7g": 0,
+     "m7a": 1,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 1,
+     "m7g": 1,
+     "m7a": 1,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Heinze",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     1,
+     0,
+     0
+    ],
+    "RL": [
+     7,
+     3,
+     1
+    ],
+    "RM": [
+     5,
+     0,
+     1
+    ],
+    "RR": [
+     3,
+     1,
+     0
+    ],
+    "RA": [
+     1,
+     1,
+     0
+    ],
+    "KM": [
+     3,
+     0,
+     0
+    ],
+    "GS": [
+     6,
+     0,
+     0
+    ],
+    "7m": [
+     8,
+     2,
+     1
+    ]
+   },
+   "team": {
+    "tf": 12,
+    "bg": 6
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       2,
+       0
+      ],
+      "Rückraum": [
+       10,
+       2
+      ],
+      "Frei": [
+       2,
+       2
+      ],
+      "7m": [
+       1,
+       1
+      ]
+     }
+    },
+    {
+     "name": "Nico Bretträger",
+     "short": "Nico",
+     "cats": {
+      "Außen": [
+       0,
+       0
+      ],
+      "Rückraum": [
+       11,
+       6
+      ],
+      "Frei": [
+       3,
+       1
+      ],
+      "7m": [
+       1,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-11",
+   "season": "2024/25",
+   "round": 11,
+   "date": null,
+   "time": null,
+   "home": false,
+   "opp": "MTV Stuttgart 2",
+   "goals": 35,
+   "against": 21,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nico Bretträger",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Moritz Stetter",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 4,
+     "m7g": 4,
+     "m7a": 4,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 5,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 8,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Micha Härdter",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Philipp Rose",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 2,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Heinze",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Bastian Maichle",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     7,
+     0,
+     1
+    ],
+    "RL": [
+     4,
+     2,
+     2
+    ],
+    "RM": [
+     8,
+     1,
+     1
+    ],
+    "RR": [
+     4,
+     1,
+     3
+    ],
+    "RA": [
+     3,
+     0,
+     4
+    ],
+    "KM": [
+     3,
+     0,
+     0
+    ],
+    "GS": [
+     2,
+     2,
+     0
+    ],
+    "7m": [
+     4,
+     0,
+     0
+    ]
+   },
+   "team": {
+    "tf": 14,
+    "bg": 20
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       2,
+       3
+      ],
+      "Rückraum": [
+       6,
+       11
+      ],
+      "Frei": [
+       8,
+       7
+      ],
+      "7m": [
+       1,
+       0
+      ]
+     }
+    },
+    {
+     "name": "Nico Bretträger",
+     "short": "Nico",
+     "cats": {
+      "Außen": [
+       1,
+       0
+      ],
+      "Rückraum": [
+       1,
+       0
+      ],
+      "Frei": [
+       1,
+       1
+      ],
+      "7m": [
+       1,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-12",
+   "season": "2024/25",
+   "round": 12,
+   "date": null,
+   "time": null,
+   "home": true,
+   "opp": "SG Schorndorf 2",
+   "goals": 25,
+   "against": 29,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nico Bretträger",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 2,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Konstantin Weissert",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 3,
+     "m7g": 3,
+     "m7a": 3,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Kevin Traub",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Marvin Wohlfahrt",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Philipp Rose",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Heinze",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Bastian Maichle",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     1,
+     0,
+     2
+    ],
+    "RL": [
+     7,
+     1,
+     1
+    ],
+    "RM": [
+     2,
+     5,
+     0
+    ],
+    "RR": [
+     4,
+     1,
+     1
+    ],
+    "RA": [
+     3,
+     0,
+     1
+    ],
+    "KM": [
+     3,
+     0,
+     0
+    ],
+    "GS": [
+     2,
+     0,
+     0
+    ],
+    "7m": [
+     3,
+     0,
+     0
+    ]
+   },
+   "team": {
+    "tf": 16,
+    "bg": 5
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       4,
+       1
+      ],
+      "Rückraum": [
+       6,
+       3
+      ],
+      "Frei": [
+       5,
+       1
+      ],
+      "7m": [
+       1,
+       0
+      ]
+     }
+    },
+    {
+     "name": "Nico Bretträger",
+     "short": "Nico",
+     "cats": {
+      "Außen": [
+       4,
+       1
+      ],
+      "Rückraum": [
+       4,
+       4
+      ],
+      "Frei": [
+       3,
+       3
+      ],
+      "7m": [
+       2,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-13",
+   "season": "2024/25",
+   "round": 13,
+   "date": null,
+   "time": null,
+   "home": true,
+   "opp": "TSV Schmiden 3",
+   "goals": 27,
+   "against": null,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nico Bretträger",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": null,
+     "miss": null,
+     "tf": null,
+     "bg": null
+    },
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": null,
+     "miss": null,
+     "tf": null,
+     "bg": null
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": null,
+     "miss": null,
+     "tf": null,
+     "bg": null
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": null,
+     "miss": null,
+     "tf": null,
+     "bg": null
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 6,
+     "m7g": 4,
+     "m7a": 5,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": null,
+     "miss": null,
+     "tf": null,
+     "bg": null
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": null,
+     "miss": null,
+     "tf": null,
+     "bg": null
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": null,
+     "miss": null,
+     "tf": null,
+     "bg": null
+    },
+    {
+     "name": "Marvin Wohlfahrt",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": null,
+     "miss": null,
+     "tf": null,
+     "bg": null
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": null,
+     "miss": null,
+     "tf": null,
+     "bg": null
+    },
+    {
+     "name": "Micha Härdter",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": null,
+     "miss": null,
+     "tf": null,
+     "bg": null
+    },
+    {
+     "name": "Philipp Rose",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": null,
+     "miss": null,
+     "tf": null,
+     "bg": null
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 6,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": null,
+     "miss": null,
+     "tf": null,
+     "bg": null
+    },
+    {
+     "name": "Benjamin Heinze",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": null,
+     "miss": null,
+     "tf": null,
+     "bg": null
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": null,
+     "miss": null,
+     "tf": null,
+     "bg": null
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": false,
+   "positions": null,
+   "team": null,
+   "keepers": [],
+   "updated": null
+  },
+  {
+   "key": "2425-14",
+   "season": "2024/25",
+   "round": 14,
+   "date": null,
+   "time": null,
+   "home": true,
+   "opp": "TSF Welzheim",
+   "goals": 33,
+   "against": 26,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nico Bretträger",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Langner",
+     "no": "",
+     "goals": 5,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 3,
+     "m7g": 1,
+     "m7a": 3,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Kevin Traub",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 1,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Lars Knauseder",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Marvin Wohlfahrt",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Micha Härdter",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 6,
+     "m7g": 1,
+     "m7a": 2,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jakob Mühlpointner",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     3,
+     2,
+     2
+    ],
+    "RL": [
+     5,
+     1,
+     2
+    ],
+    "RM": [
+     5,
+     4,
+     1
+    ],
+    "RR": [
+     1,
+     1,
+     3
+    ],
+    "RA": [
+     1,
+     0,
+     0
+    ],
+    "KM": [
+     3,
+     0,
+     0
+    ],
+    "GS": [
+     13,
+     0,
+     0
+    ],
+    "7m": [
+     2,
+     1,
+     3
+    ]
+   },
+   "team": {
+    "tf": 9,
+    "bg": 8
+   },
+   "keepers": [
+    {
+     "name": "Nico Bretträger",
+     "short": "Nico",
+     "cats": {
+      "Außen": [
+       1,
+       6
+      ],
+      "Rückraum": [
+       7,
+       11
+      ],
+      "Frei": [
+       4,
+       4
+      ],
+      "7m": [
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "name": "Lars Knauseder",
+     "short": "Lars",
+     "cats": {
+      "Außen": [
+       3,
+       1
+      ],
+      "Rückraum": [
+       5,
+       0
+      ],
+      "Frei": [
+       4,
+       1
+      ],
+      "7m": [
+       2,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-15",
+   "season": "2024/25",
+   "round": 15,
+   "date": null,
+   "time": null,
+   "home": false,
+   "opp": "VfL Waiblingen 3",
+   "goals": 28,
+   "against": 30,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nico Bretträger",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Konstantin Weissert",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Langner",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 4,
+     "m7g": 1,
+     "m7a": 3,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Kevin Traub",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 2,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Marvin Wohlfahrt",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Florian Krahl",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Micha Härdter",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 8,
+     "m7g": 4,
+     "m7a": 5,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     1,
+     2,
+     1
+    ],
+    "RL": [
+     3,
+     1,
+     0
+    ],
+    "RM": [
+     4,
+     2,
+     0
+    ],
+    "RR": [
+     3,
+     2,
+     0
+    ],
+    "RA": [
+     4,
+     1,
+     1
+    ],
+    "KM": [
+     3,
+     0,
+     0
+    ],
+    "GS": [
+     6,
+     1,
+     0
+    ],
+    "7m": [
+     4,
+     2,
+     1
+    ]
+   },
+   "team": {
+    "tf": 19,
+    "bg": 6
+   },
+   "keepers": [
+    {
+     "name": "Florian Krahl",
+     "short": "Flo",
+     "cats": {
+      "Außen": [
+       6,
+       3
+      ],
+      "Rückraum": [
+       4,
+       2
+      ],
+      "Frei": [
+       10,
+       5
+      ],
+      "7m": [
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "name": "Nico Bretträger",
+     "short": "Nico",
+     "cats": {
+      "Außen": [
+       4,
+       0
+      ],
+      "Rückraum": [
+       2,
+       1
+      ],
+      "Frei": [
+       3,
+       2
+      ],
+      "7m": [
+       1,
+       1
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-16",
+   "season": "2024/25",
+   "round": 16,
+   "date": null,
+   "time": null,
+   "home": true,
+   "opp": "SC Korb",
+   "goals": 30,
+   "against": 22,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nico Bretträger",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 5,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Langner",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 4,
+     "m7g": 1,
+     "m7a": 3,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Kevin Traub",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Marvin Wohlfahrt",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Nils Pathenschneider",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     0,
+     3,
+     0
+    ],
+    "RL": [
+     0,
+     0,
+     3
+    ],
+    "RM": [
+     3,
+     1,
+     2
+    ],
+    "RR": [
+     3,
+     1,
+     0
+    ],
+    "RA": [
+     5,
+     2,
+     0
+    ],
+    "KM": [
+     5,
+     0,
+     0
+    ],
+    "GS": [
+     13,
+     0,
+     2
+    ],
+    "7m": [
+     1,
+     2,
+     0
+    ]
+   },
+   "team": {
+    "tf": 19,
+    "bg": null
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       1,
+       5
+      ],
+      "Rückraum": [
+       4,
+       6
+      ],
+      "Frei": [
+       4,
+       2
+      ],
+      "7m": [
+       3,
+       1
+      ]
+     }
+    },
+    {
+     "name": "Nico Bretträger",
+     "short": "Nico",
+     "cats": {
+      "Außen": [
+       1,
+       2
+      ],
+      "Rückraum": [
+       5,
+       4
+      ],
+      "Frei": [
+       2,
+       2
+      ],
+      "7m": [
+       2,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-17",
+   "season": "2024/25",
+   "round": 17,
+   "date": null,
+   "time": null,
+   "home": false,
+   "opp": "Hbi Weilimdorf Feuerbach 2",
+   "goals": 27,
+   "against": 24,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nico Bretträger",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Langner",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Moritz Stetter",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 1,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 9,
+     "m7g": 8,
+     "m7a": 9,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Kevin Traub",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Marvin Wohlfahrt",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Heinze",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     3,
+     1,
+     2
+    ],
+    "RL": [
+     3,
+     1,
+     1
+    ],
+    "RM": [
+     2,
+     1,
+     1
+    ],
+    "RR": [
+     1,
+     1,
+     1
+    ],
+    "RA": [
+     2,
+     3,
+     1
+    ],
+    "KM": [
+     1,
+     0,
+     0
+    ],
+    "GS": [
+     7,
+     0,
+     1
+    ],
+    "7m": [
+     8,
+     1,
+     0
+    ]
+   },
+   "team": {
+    "tf": 10,
+    "bg": 11
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       2,
+       4
+      ],
+      "Rückraum": [
+       2,
+       0
+      ],
+      "Frei": [
+       4,
+       3
+      ],
+      "7m": [
+       3,
+       0
+      ]
+     }
+    },
+    {
+     "name": "Nico Bretträger",
+     "short": "Nico",
+     "cats": {
+      "Außen": [
+       1,
+       0
+      ],
+      "Rückraum": [
+       1,
+       0
+      ],
+      "Frei": [
+       8,
+       6
+      ],
+      "7m": [
+       3,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-18",
+   "season": "2024/25",
+   "round": 18,
+   "date": null,
+   "time": null,
+   "home": true,
+   "opp": "HSV Stammheim/Zuffenhausen",
+   "goals": 37,
+   "against": 31,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nico Bretträger",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 6,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Langner",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Moritz Stetter",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 7,
+     "m7g": 4,
+     "m7a": 5,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Kevin Traub",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Marvin Wohlfahrt",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 3,
+     "dis": 1,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 6,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Bastian Maichle",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jakob Mühlpointner",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     2,
+     1,
+     2
+    ],
+    "RL": [
+     8,
+     0,
+     3
+    ],
+    "RM": [
+     4,
+     4,
+     2
+    ],
+    "RR": [
+     4,
+     1,
+     0
+    ],
+    "RA": [
+     3,
+     0,
+     1
+    ],
+    "KM": [
+     6,
+     2,
+     0
+    ],
+    "GS": [
+     6,
+     0,
+     1
+    ],
+    "7m": [
+     4,
+     1,
+     1
+    ]
+   },
+   "team": {
+    "tf": 12,
+    "bg": 15
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       1,
+       1
+      ],
+      "Rückraum": [
+       4,
+       3
+      ],
+      "Frei": [
+       8,
+       4
+      ],
+      "7m": [
+       1,
+       1
+      ]
+     }
+    },
+    {
+     "name": "Nico Bretträger",
+     "short": "Nico",
+     "cats": {
+      "Außen": [
+       1,
+       3
+      ],
+      "Rückraum": [
+       4,
+       2
+      ],
+      "Frei": [
+       10,
+       2
+      ],
+      "7m": [
+       2,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-19",
+   "season": "2024/25",
+   "round": 19,
+   "date": null,
+   "time": null,
+   "home": true,
+   "opp": "HSG Ca-Mü-Max",
+   "goals": 25,
+   "against": 24,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Langner",
+     "no": "",
+     "goals": 7,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 9,
+     "m7g": 6,
+     "m7a": 6,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Kevin Traub",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Marvin Wohlfahrt",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Florian Krahl",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 3,
+     "dis": 1,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Nils Pathenschneider",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     1,
+     4,
+     1
+    ],
+    "RL": [
+     0,
+     1,
+     1
+    ],
+    "RM": [
+     5,
+     3,
+     0
+    ],
+    "RR": [
+     2,
+     2,
+     0
+    ],
+    "RA": [
+     4,
+     3,
+     1
+    ],
+    "KM": [
+     2,
+     0,
+     0
+    ],
+    "GS": [
+     5,
+     1,
+     0
+    ],
+    "7m": [
+     6,
+     0,
+     0
+    ]
+   },
+   "team": {
+    "tf": 14,
+    "bg": 17
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       5,
+       7
+      ],
+      "Rückraum": [
+       11,
+       4
+      ],
+      "Frei": [
+       1,
+       1
+      ],
+      "7m": [
+       2,
+       0
+      ]
+     }
+    },
+    {
+     "name": "Florian Krahl",
+     "short": "Flo",
+     "cats": {
+      "Außen": [
+       1,
+       0
+      ],
+      "Rückraum": [
+       0,
+       0
+      ],
+      "Frei": [
+       3,
+       0
+      ],
+      "7m": [
+       1,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-20",
+   "season": "2024/25",
+   "round": 20,
+   "date": null,
+   "time": null,
+   "home": false,
+   "opp": "SV Stuttgarter Kickers",
+   "goals": 29,
+   "against": 30,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nico Bretträger",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Langner",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Moritz Stetter",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 3,
+     "m7g": 1,
+     "m7a": 3,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Kevin Traub",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 5,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Marvin Wohlfahrt",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 6,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Bastian Maichle",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     5,
+     1,
+     1
+    ],
+    "RL": [
+     3,
+     1,
+     2
+    ],
+    "RM": [
+     5,
+     1,
+     1
+    ],
+    "RR": [
+     7,
+     1,
+     0
+    ],
+    "RA": [
+     4,
+     0,
+     1
+    ],
+    "KM": [
+     2,
+     0,
+     1
+    ],
+    "GS": [
+     2,
+     0,
+     3
+    ],
+    "7m": [
+     1,
+     0,
+     2
+    ]
+   },
+   "team": {
+    "tf": 20,
+    "bg": 12
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       4,
+       6
+      ],
+      "Rückraum": [
+       7,
+       5
+      ],
+      "Frei": [
+       9,
+       5
+      ],
+      "7m": [
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "name": "Nico Bretträger",
+     "short": "Nico",
+     "cats": {
+      "Außen": [
+       0,
+       0
+      ],
+      "Rückraum": [
+       7,
+       2
+      ],
+      "Frei": [
+       2,
+       1
+      ],
+      "7m": [
+       1,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-21",
+   "season": "2024/25",
+   "round": 21,
+   "date": null,
+   "time": null,
+   "home": false,
+   "opp": "TV Bittenfeld 4",
+   "goals": 32,
+   "against": 27,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jan Rixe",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Konstantin Weissert",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Langner",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Moritz Stetter",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 6,
+     "m7g": 4,
+     "m7a": 6,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Kevin Traub",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Benjamin Traub",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Lars Knauseder",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 5,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Joni Ade",
+     "no": "",
+     "goals": 8,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Noah Halbgewachs",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     1,
+     2,
+     0
+    ],
+    "RL": [
+     9,
+     0,
+     0
+    ],
+    "RM": [
+     2,
+     0,
+     2
+    ],
+    "RR": [
+     7,
+     3,
+     0
+    ],
+    "RA": [
+     1,
+     3,
+     0
+    ],
+    "KM": [
+     4,
+     0,
+     0
+    ],
+    "GS": [
+     4,
+     0,
+     0
+    ],
+    "7m": [
+     4,
+     2,
+     0
+    ]
+   },
+   "team": {
+    "tf": 15,
+    "bg": 8
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       1,
+       0
+      ],
+      "Rückraum": [
+       5,
+       2
+      ],
+      "Frei": [
+       2,
+       1
+      ],
+      "7m": [
+       1,
+       1
+      ]
+     }
+    },
+    {
+     "name": "Lars Knauseder",
+     "short": "Lars",
+     "cats": {
+      "Außen": [
+       0,
+       1
+      ],
+      "Rückraum": [
+       6,
+       7
+      ],
+      "Frei": [
+       10,
+       2
+      ],
+      "7m": [
+       2,
+       0
+      ]
+     }
+    }
+   ],
+   "updated": null
+  },
+  {
+   "key": "2425-22",
+   "season": "2024/25",
+   "round": 22,
+   "date": null,
+   "time": null,
+   "home": true,
+   "opp": "MTV Stuttgart 2",
+   "goals": 28,
+   "against": 27,
+   "half": null,
+   "sgid": null,
+   "venue": null,
+   "source": "excel",
+   "players": [
+    {
+     "name": "Nikita Drozd",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Daniel Hirsch",
+     "no": "",
+     "goals": 1,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Konstantin Weissert",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Langner",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Moritz Stetter",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Max Dengler",
+     "no": "",
+     "goals": 9,
+     "m7g": 4,
+     "m7a": 5,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Kevin Traub",
+     "no": "",
+     "goals": 3,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Lars Knauseder",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jim Weinacht",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Corin Östermann",
+     "no": "",
+     "goals": 4,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Tom Unterberg",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 1,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Janis Goretzki",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Bastian Maichle",
+     "no": "",
+     "goals": 2,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 0,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    },
+    {
+     "name": "Jakob Mühlpointner",
+     "no": "",
+     "goals": 0,
+     "m7g": 0,
+     "m7a": 0,
+     "yel": 0,
+     "two": 1,
+     "dis": 0,
+     "saved": 0,
+     "miss": 0,
+     "tf": 0,
+     "bg": 0
+    }
+   ],
+   "opp7m": null,
+   "events": [],
+   "warnings": [],
+   "manual": true,
+   "positions": {
+    "LA": [
+     2,
+     4,
+     2
+    ],
+    "RL": [
+     1,
+     2,
+     2
+    ],
+    "RM": [
+     7,
+     0,
+     2
+    ],
+    "RR": [
+     3,
+     2,
+     0
+    ],
+    "RA": [
+     6,
+     0,
+     0
+    ],
+    "KM": [
+     4,
+     1,
+     0
+    ],
+    "GS": [
+     1,
+     0,
+     1
+    ],
+    "7m": [
+     4,
+     1,
+     0
+    ]
+   },
+   "team": {
+    "tf": 13,
+    "bg": 13
+   },
+   "keepers": [
+    {
+     "name": "Janis Goretzki",
+     "short": "Janis",
+     "cats": {
+      "Außen": [
+       2,
+       1
+      ],
+      "Rückraum": [
+       3,
+       1
+      ],
+      "Frei": [
+       8,
+       1
+      ],
+      "7m": [
+       0,
+       1
+      ]
+     }
+    },
+    {
+     "name": "Lars Knauseder",
+     "short": "Lars",
+     "cats": {
+      "Außen": [
+       3,
+       2
+      ],
+      "Rückraum": [
+       0,
+       3
+      ],
+      "Frei": [
+       10,
+       2
+      ],
+      "7m": [
+       1,
+       1
+      ]
+     }
+    }
+   ],
+   "updated": null
+  }
+ ]
+}

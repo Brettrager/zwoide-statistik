@@ -1,0 +1,32 @@
+{
+  "title": "Zwoide",
+  "team": "HC Winnenden 2",
+  "season": "2026/27",
+  "league": {
+    "og": 216,
+    "lid": 167301,
+    "short": "M-BL-2-SRM"
+  },
+  "repo": {
+    "owner": "Brettrager",
+    "name": "zwoide-statistik",
+    "branch": "main"
+  },
+  "handballstatistik_repo": "Brettrager/handballstatistik",
+  "keepers": {
+    "Lars": "Lars Knauseder",
+    "Flo": "Florian Krahl",
+    "Janis": "Janis Goretzki",
+    "Nico": "Nico Bretträger"
+  },
+  "name_aliases": {
+    "Elias Zinser": "Elias Zinßer"
+  },
+  "poll": {
+    "first_check_min": 75,
+    "alert_min": 150,
+    "alert_window_min": 10,
+    "until_hour": 24
+  },
+  "past_leagues": []
+}

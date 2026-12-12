@@ -1,0 +1,187 @@
+{
+ "positions": {
+  "LA": [
+   1,
+   0,
+   2
+  ],
+  "RL": [
+   5,
+   1,
+   3
+  ],
+  "RM": [
+   4,
+   1,
+   0
+  ],
+  "RR": [
+   2,
+   1,
+   1
+  ],
+  "RA": [
+   4,
+   1,
+   1
+  ],
+  "KM": [
+   4,
+   1,
+   0
+  ],
+  "GS": [
+   3,
+   2,
+   1
+  ],
+  "7m": [
+   7,
+   1,
+   0
+  ]
+ },
+ "team": {
+  "tf": 11,
+  "bg": 7
+ },
+ "keepers": [
+  {
+   "name": "Lars Knauseder",
+   "short": "Lars",
+   "cats": {
+    "Außen": [
+     4,
+     3
+    ],
+    "Rückraum": [
+     3,
+     7
+    ],
+    "Frei": [
+     12,
+     9
+    ],
+    "7m": [
+     4,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Janis Goretzki",
+   "short": "Janis",
+   "cats": {
+    "Außen": [
+     0,
+     0
+    ],
+    "Rückraum": [
+     0,
+     0
+    ],
+    "Frei": [
+     0,
+     0
+    ],
+    "7m": [
+     2,
+     0
+    ]
+   }
+  }
+ ],
+ "players": {
+  "Philipp Rose": {
+   "saved": 1,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Nikita Drozd": {
+   "saved": 1,
+   "miss": 1,
+   "tf": 1,
+   "bg": 0
+  },
+  "Daniel Hirsch": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Max Dengler": {
+   "saved": 2,
+   "miss": 0,
+   "tf": 2,
+   "bg": 1
+  },
+  "Benjamin Traub": {
+   "saved": 1,
+   "miss": 2,
+   "tf": 1,
+   "bg": 1
+  },
+  "Lars Knauseder": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Jim Weinacht": {
+   "saved": 1,
+   "miss": 0,
+   "tf": 2,
+   "bg": 2
+  },
+  "Marvin Wohlfahrt": {
+   "saved": 1,
+   "miss": 0,
+   "tf": 2,
+   "bg": 1
+  },
+  "Micha Roth": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 2,
+   "bg": 0
+  },
+  "Tom Unterberg": {
+   "saved": 0,
+   "miss": 2,
+   "tf": 1,
+   "bg": 1
+  },
+  "Luca Ricking": {
+   "saved": 0,
+   "miss": 3,
+   "tf": 0,
+   "bg": 0
+  },
+  "Janis Goretzki": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Yannik Spindler": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Elias Zinßer": {
+   "saved": 1,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  }
+ },
+ "complete": {
+  "team": true,
+  "players": true
+ },
+ "key": "9679076",
+ "source": "Excel 2627-01",
+ "updated": "2026-12-12T09:21:21+01:00"
+}

@@ -1,0 +1,175 @@
+{
+ "positions": {
+  "LA": [
+   2,
+   1,
+   1
+  ],
+  "RL": [
+   7,
+   2,
+   1
+  ],
+  "RM": [
+   4,
+   2,
+   3
+  ],
+  "RR": [
+   2,
+   2,
+   1
+  ],
+  "RA": [
+   4,
+   1,
+   0
+  ],
+  "KM": [
+   1,
+   1,
+   0
+  ],
+  "GS": [
+   1,
+   0,
+   1
+  ],
+  "7m": [
+   3,
+   1,
+   0
+  ]
+ },
+ "team": {
+  "tf": 15,
+  "bg": 13
+ },
+ "keepers": [
+  {
+   "name": "Florian Krahl",
+   "short": "Flo",
+   "cats": {
+    "Außen": [
+     4,
+     5
+    ],
+    "Rückraum": [
+     5,
+     2
+    ],
+    "Frei": [
+     13,
+     2
+    ],
+    "7m": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "name": "Janis Goretzki",
+   "short": "Janis",
+   "cats": {
+    "Außen": [
+     0,
+     1
+    ],
+    "Rückraum": [
+     2,
+     1
+    ],
+    "Frei": [
+     2,
+     1
+    ],
+    "7m": [
+     2,
+     0
+    ]
+   }
+  }
+ ],
+ "players": {
+  "Nikita Drozd": {
+   "saved": 1,
+   "miss": 0,
+   "tf": 1,
+   "bg": 1
+  },
+  "Daniel Hirsch": {
+   "saved": 1,
+   "miss": 1,
+   "tf": 0,
+   "bg": 1
+  },
+  "Max Dengler": {
+   "saved": 2,
+   "miss": 1,
+   "tf": 1,
+   "bg": 1
+  },
+  "Benjamin Traub": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 2,
+   "bg": 0
+  },
+  "Jim Weinacht": {
+   "saved": 1,
+   "miss": 2,
+   "tf": 6,
+   "bg": 2
+  },
+  "Marvin Wohlfahrt": {
+   "saved": 2,
+   "miss": 1,
+   "tf": 3,
+   "bg": 1
+  },
+  "Micha Roth": {
+   "saved": 0,
+   "miss": 1,
+   "tf": 2,
+   "bg": 1
+  },
+  "Tom Unterberg": {
+   "saved": 3,
+   "miss": 1,
+   "tf": 0,
+   "bg": 1
+  },
+  "Janis Goretzki": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Yannik Spindler": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 1
+  },
+  "Florian Krahl": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  },
+  "Konstantin Weissert": {
+   "saved": 0,
+   "miss": 0,
+   "tf": 0,
+   "bg": 0
+  }
+ },
+ "complete": {
+  "team": true,
+  "players": true
+ },
+ "key": "9679156",
+ "source": "Excel 2627-04",
+ "updated": "2026-12-12T09:21:21+01:00"
+}

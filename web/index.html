@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#14305e">
+<title>Zwoide</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="app.css?v=__BUILD__">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <a class="brand" href="#/"><span class="logo">Z</span><span>Zwoide</span></a>
+    <nav class="nav" id="nav">
+      <a href="#/" data-r="saison">Saison</a>
+      <a href="#/spiele" data-r="spiele">Spiele</a>
+      <a href="#/spieler" data-r="spieler">Spieler</a>
+      <a href="#/torhueter" data-r="torhueter">Torhüter</a>
+      <a href="#/wurfbild" data-r="wurfbild">Wurfbild</a>
+      <a href="#/gegner" data-r="gegner">Gegner</a>
+      <a href="#/erfassen" data-r="erfassen" class="nav-entry">Erfassen</a>
+    </nav>
+    <label class="season-pick"><span class="sr">Saison</span><select id="season"></select></label>
+  </div>
+</header>
+<main id="app" class="wrap"><p class="muted">Lädt …</p></main>
+<div id="tip" class="tip" role="tooltip" hidden></div>
+<div id="toast" class="toast" hidden></div>
+<script>window.BUILD = "__BUILD__";</script>
+<script src="app.js?v=__BUILD__"></script>
+</body>
+</html>
