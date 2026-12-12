@@ -687,13 +687,94 @@ function viewGegnerDetail(club) {
   <div class="kpis">${kpi('Bilanz', `${a.W}-${a.D}-${a.L}`)}${kpi('Tore', `${a.goals}:${a.against}`, per(a.goals, a.scored) + ' : ' + per(a.against, a.scored) + ' pro Spiel')}${kpi('Wurfquote', a.shotRate == null ? '–' : Math.round(a.shotRate) + ' %')}${kpi('TW-Quote', a.gkRate == null ? '–' : Math.round(a.gkRate) + ' %')}${kpi('7m', pct(a.m7g, a.m7a), `${a.m7g}/${a.m7a}`)}</div>
   <section class="card" style="margin-top:1rem"><h2>Spiele gegen ${esc(shortOpp(c.name))}</h2><div class="games">${c.games.slice().reverse().map(gameRow).join('')}</div></section>` : ''}
   ${scoutHtml}
-  ${c.games.length ? `<h2 style="margin:1.5rem 0 .5rem">Im direkten Duell</h2><div class="grid g2">
+  ${c.games.length ? `<h2 style="margin:1.5rem 0 .5rem">Im direkten Duell</h2>${oppShotsSection(c)}<div class="grid g2">
     ${defHtml || '<section class="card"><h2>Würfe aufs Tor nach Wurfart</h2><div class="empty">Keine Torhüter-Werte erfasst</div></section>'}
     <section class="card"><h2>Torschützen ${esc(shortOpp(c.name))}</h2>${vsList.length ? `<div class="tbl-wrap"><table class="t"><thead><tr><th>Nr</th><th class="l">Spieler</th><th>Sp</th><th>Tore</th><th>7m</th><th>2′</th></tr></thead><tbody>${vsList.slice(0, 10).map(p => `<tr><td class="dim">${esc(p.no)}</td><td class="l name">${esc(p.name)}</td><td>${p.gp}</td><td><b>${p.goals}</b></td><td>${p.m7a ? p.m7g + '/' + p.m7a : ''}</td><td>${p.two || ''}</td></tr>`).join('')}</tbody></table></div>` : '<div class="empty">Nur für Spiele mit Spielbericht (ab 2026/27)</div>'}</section>
     <section class="card"><h2>Torschützen Zwoide</h2><div class="tbl-wrap"><table class="t"><thead><tr><th class="l">Spieler</th><th>Sp</th><th>Tore</th><th>Wurfquote</th></tr></thead><tbody>${ours.map(p => `<tr><td class="l name"><a href="#/spieler/${enc(p.name)}">${esc(p.name)}</a></td><td>${p.gp}</td><td><b>${p.goals}</b></td><td>${rateBar(p.rate)}</td></tr>`).join('')}</tbody></table></div></section>
     <section class="card"><h2>Wurfbild Zwoide</h2>${a.mg ? court(a.pos) : '<div class="empty">Keine Positionswerte erfasst</div>'}</section>
   </div>` : ''}`;
 }
+
+/* ---------- opponent shots from the paper shot sheets ---------- */
+const SIT_NAME = { A: 'Außen', R: 'Rückraum', F: 'Frei', '7m': '7m' };
+const ZROW = ['oben', 'Mitte', 'unten'], ZCOL = ['links', 'Mitte', 'rechts'];
+const shotSit = s => s.m7 ? '7m' : s.sit;
+const shotZone = s => { const c = Math.min(2, Math.max(0, Math.floor(s.x * 3))), r = Math.min(2, Math.max(0, Math.floor(s.y * 3))); return r * 3 + c; };
+const zoneName = z => z === 4 ? 'Mitte' : `${ZROW[Math.floor(z / 3)]} ${ZCOL[z % 3]}`;
+function goalChart(shots) {
+  const W = 360, H = 250, X0 = 30, Y0 = 22, GW = 300, GH = 200;
+  const n = shots.length, zc = Array.from({ length: 9 }, () => [0, 0]);
+  shots.forEach(s => { const z = shotZone(s); zc[z][1]++; if (s.res === 'goal') zc[z][0]++; });
+  const maxShare = Math.max(1, ...zc.map(z => z[1]));
+  let s = `<svg class="chart goal" viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Wurfbild aufs Tor">`;
+  for (let z = 0; z < 9; z++) {
+    const c = z % 3, r = Math.floor(z / 3), [g, k] = zc[z];
+    const x = X0 + c * GW / 3, y = Y0 + r * GH / 3;
+    s += `<g ${tipAttr(`<b>${zoneName(z)}</b><br>${k} Würfe (${pct(k, n)}) · ${g} Tore · Quote ${pct(g, k)}`)}><rect x="${x}" y="${y}" width="${GW / 3}" height="${GH / 3}" fill="var(--text)" fill-opacity="${k ? (0.05 + 0.25 * k / maxShare).toFixed(3) : 0}" stroke="var(--line)"/>`;
+    s += `<text x="${x + 8}" y="${y + 18}" class="zs" style="fill:var(--text-2)">${k ? `${g}/${k}` : ''}</text></g>`;
+  }
+  s += `<path d="M${X0 - 6},${Y0 + GH} V${Y0 - 6} H${X0 + GW + 6} V${Y0 + GH}" fill="none" stroke="var(--text)" stroke-width="10" stroke-dasharray="20 20" stroke-linejoin="miter"/>`;
+  s += `<path d="M${X0 - 6},${Y0 + GH} V${Y0 - 6} H${X0 + GW + 6} V${Y0 + GH}" fill="none" stroke="var(--text)" stroke-width="10" opacity=".35"/>`;
+  s += `<line x1="0" y1="${Y0 + GH + 1}" x2="${W}" y2="${Y0 + GH + 1}" stroke="var(--text-3)"/>`;
+  for (const sh of shots) {
+    const cx = Math.max(6, Math.min(W - 6, X0 + sh.x * GW)), cy = Math.max(6, Math.min(H - 6, Y0 + sh.y * GH));
+    const tip = tipAttr(`<b>#${esc(sh.no)}${sh.name ? ' ' + esc(sh.name) : ''}</b> · ${SIT_NAME[shotSit(sh)]}${sh.type ? ' · ' + esc(sh.type) : ''}<br>${{ goal: 'Tor', save: 'Gehalten', miss: 'Vorbei' }[sh.res]} · ${zoneName(shotZone(sh))}<br>${esc(sh.game)}${sh.unsure ? `<br><i>unsicher: ${esc(sh.unsure)}</i>` : ''}`);
+    if (sh.res === 'goal') s += `<circle cx="${cx}" cy="${cy}" r="6" fill="var(--s2)" stroke="var(--surface)" stroke-width="1.5" ${tip}/>`;
+    else if (sh.res === 'save') s += `<circle cx="${cx}" cy="${cy}" r="5.5" fill="var(--surface)" stroke="var(--s1)" stroke-width="2.5" ${tip}/>`;
+    else s += `<g ${tip}><circle cx="${cx}" cy="${cy}" r="7" fill="transparent"/><path d="M${cx - 5},${cy - 5}L${cx + 5},${cy + 5}M${cx + 5},${cy - 5}L${cx - 5},${cy + 5}" stroke="var(--text-2)" stroke-width="2.5"/></g>`;
+  }
+  return s + '</svg>';
+}
+const shotGameDate = g => g.date ? fmtDate(g) + ' ' + g.season.slice(2) : g.opp_shots_date ? g.opp_shots_date.split('-').reverse().join('.') : 'Spieltag ' + g.round + ' ' + g.season.slice(2);
+function oppShotsSection(c) {
+  // Current roster (this season's match reports): who wears that number today
+  const cur = new Map(((D.scout && D.scout[c.club] && D.scout[c.club].players) || []).filter(p => p.no).map(p => [String(p.no), p.name]));
+  const games = c.games.filter(g => g.opp_shots && g.opp_shots.length);
+  if (!games.length) return `<section class="card" style="margin-bottom:1rem"><h2>Würfe des Gegners (Wurfbögen)</h2><div class="empty">Noch keine Wurfbögen ausgewertet · Fotos unter <a href="#/bogen">Erfassen → Wurfbögen hochladen</a></div></section>`;
+  const all = [];
+  games.forEach(g => {
+    const names = new Map((g.opp_players || []).filter(p => p.no).map(p => [String(p.no), p.name]));
+    g.opp_shots.forEach(s => all.push({ ...s, name: names.get(String(s.no)) || '', game: `${shotGameDate(g)} ${g.home ? 'Heim' : 'Auswärts'}` }));
+  });
+  const kSit = 'shots-sit-' + c.club, kNo = 'shots-no-' + c.club;
+  const sit = S.mode[kSit] || '', no = S.mode[kNo] || '';
+  const bySit = all.filter(s => !sit || shotSit(s) === sit);
+  const shown = bySit.filter(s => !no || s.no === no);
+  const pm = new Map();
+  for (const s of bySit) {
+    const e = pm.get(s.no) || { no: s.no, name: s.name, n: 0, goal: 0, save: 0, miss: 0, sit: { A: 0, R: 0, F: 0, '7m': 0 }, z: Array(9).fill(0), unsure: 0 };
+    e.n++; e[s.res]++; e.sit[shotSit(s)]++; e.z[shotZone(s)]++; if (s.unsure) e.unsure++; e.name = e.name || s.name; pm.set(s.no, e);
+  }
+  const pl = [...pm.values()].sort((a, b) => b.n - a.n || b.goal - a.goal);
+  const fav = e => { const m = Math.max(...e.z); return e.n >= 3 && m >= 2 ? zoneName(e.z.indexOf(m)) + ` <span class="dim">(${m}/${e.n})</span>` : ''; };
+  const sitCount = k => all.filter(s => shotSit(s) === k).length;
+  const sitRow = k => { const l = all.filter(s => shotSit(s) === k), g = l.filter(s => s.res === 'goal').length; return `<tr><td class="l">${SIT_NAME[k]}</td><td>${l.length}</td><td>${pct(l.length, all.length)}</td><td>${g}</td><td>${l.filter(s => s.res === 'save').length}</td><td>${l.filter(s => s.res === 'miss').length}</td><td>${rateBar(pctN(g, l.length))}</td></tr>`; };
+  const goalsOnSheet = sum(games, g => g.opp_shots.filter(s => s.res === 'goal').length), against = sum(games, g => g.against || 0);
+  const nT = shown.filter(s => s.res === 'goal').length;
+  return `<section class="card" style="margin-bottom:1rem"><div class="card-head"><h2>Würfe des Gegners <span class="muted small" style="font-weight:400">· Wurfbögen aus ${games.length} Spiel${games.length > 1 ? 'en' : ''}</span></h2>
+    <div class="seg" data-mode="${esc(kSit)}"><button data-v="" class="${sit ? '' : 'on'}">Alle</button>${['A', 'R', 'F', '7m'].filter(k => sitCount(k)).map(k => `<button data-v="${k}" class="${sit === k ? 'on' : ''}">${SIT_NAME[k]}</button>`).join('')}</div></div>
+    <div class="grid g2">
+      <div><div class="small" style="margin-bottom:.3rem"><b>${no ? '#' + esc(no) + (pm.get(no) && pm.get(no).name ? ' ' + esc(pm.get(no).name) : '') : 'Alle Spieler'}</b>${sit ? ' · ' + SIT_NAME[sit] : ''} · ${shown.length} Würfe, ${nT} Tore (${pct(nT, shown.length)})${no ? ` · <a href="#" data-shotno="" data-club="${esc(c.club)}">alle zeigen</a>` : ''}</div>
+        ${goalChart(shown)}
+        ${legend([['var(--s2)', 'Tor'], ['var(--s1)', 'Gehalten'], ['var(--text-2)', 'Vorbei']])}
+        <div class="small muted">Ansicht wie auf dem Bogen · Felder: Tore/Würfe, dunkler = mehr Würfe</div></div>
+      <div>        <h3>Nach Situation</h3>
+        <div class="tbl-wrap"><table class="t"><thead><tr><th class="l">Situation</th><th>Würfe</th><th>Anteil</th><th>Tore</th><th>Geh.</th><th>Vorb.</th><th>Quote</th></tr></thead><tbody>${['A', 'R', 'F', '7m'].filter(k => sitCount(k)).map(sitRow).join('')}</tbody></table></div>
+        <div class="small muted" style="margin-top:.5rem">Auf den Bögen: ${goalsOnSheet} von ${against} Gegentoren${goalsOnSheet < against ? ' – nicht jeder Wurf wird notiert' : ''}. Spiele: ${games.map(g => `<a href="#/spiel/${enc(g.key)}">${shotGameDate(g)}</a>`).join(', ')}.</div></div>
+    </div>
+    <h3 style="margin-top:1rem">Spieler</h3>
+<div class="tbl-wrap"><table class="t"><thead><tr><th>Nr</th><th class="l">Spieler</th><th>Würfe</th><th>Tore</th><th>Geh.</th><th>Vorb.</th><th>Quote</th><th title="Außen / Rückraum / Frei / 7m">A/R/F/7m</th><th class="l">Lieblingsecke</th></tr></thead><tbody>
+        ${pl.map(e => `<tr class="${no === e.no ? 'ours ' : ''}click" data-shotno="${esc(e.no)}" data-club="${esc(c.club)}"><td><b>${esc(e.no)}</b>${e.unsure ? '<span class="dim" title="mindestens ein Eintrag unsicher gelesen">?</span>' : ''}</td><td class="l name">${e.name ? esc(e.name) : cur.has(e.no) ? `<span class="dim" title="trägt diese Nummer in der Saison ${esc(D.season)}">${esc(cur.get(e.no))}*</span>` : '<span class="dim">–</span>'}</td><td>${e.n}</td><td><b>${e.goal}</b></td><td>${e.save}</td><td>${e.miss}</td><td>${pct(e.goal, e.n)}</td><td class="dim">${['A', 'R', 'F', '7m'].map(k => e.sit[k] || '·').join('/')}</td><td class="l small">${fav(e)}</td></tr>`).join('')}
+        </tbody></table></div>
+        <div class="small muted">Zeile antippen = nur dieser Spieler im Tor. * = trägt die Nummer in der Saison ${esc(D.season)} (laut Spielberichten) – früher kann es ein anderer Spieler gewesen sein.</div>
+    </section>`;
+}
+document.addEventListener('click', e => {
+  const r = e.target.closest('[data-shotno]'); if (!r) return;
+  e.preventDefault();
+  const k = 'shots-no-' + r.dataset.club, v = r.dataset.shotno;
+  S.mode[k] = S.mode[k] === v ? '' : v; render();
+});
 
 document.addEventListener('click', e => {
   const z = e.target.closest('.court.click [data-zgrp]'), b = e.target.closest('.seg[data-gamegrp] button');

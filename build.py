@@ -27,6 +27,7 @@ DATA = ROOT / "data"
 REPORTS = DATA / "reports"
 MANUAL = DATA / "manual"
 HISTORY = DATA / "history"
+SHOTS = DATA / "shots"  # opponent shot sheets read from photos: data/shots/<game key>.json
 WEB = ROOT / "web"
 API = "https://spo.handball4all.de/service/if_g_json.php"
 REPORT_URL = "https://spo.handball4all.de/misc/sboPublicReports.php?sGID={}"
@@ -311,6 +312,15 @@ def main() -> None:
         for hg in json.loads(f.read_text(encoding="utf-8"))["games"]:
             hg["opp_club"] = club_of(hg["opp"])
             games.append(hg)
+
+    # Opponent shots from the paper shot sheets (photos, digitised by Claude)
+    for g in games:
+        f = SHOTS / f"{g['key']}.json"
+        if f.exists():
+            sd = json.loads(f.read_text(encoding="utf-8"))
+            g["opp_shots"] = sd["shots"]
+            g["opp_shots_note"] = sd.get("note") or ""
+            g["opp_shots_date"] = sd.get("date")
 
     # Short opponent names from the API (for the table and upcoming games) -> full report names
     short_to_full: dict[str, str] = {}

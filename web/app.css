@@ -189,6 +189,8 @@ dialog input[type=password], dialog input[type=text] { width: 100%; font: inheri
 .up-x { position: absolute; right: .25rem; top: .25rem; width: 1.7rem; height: 1.7rem; border-radius: 50%; border: none; background: rgba(0,0,0,.6); color: #fff; font-size: .85rem; cursor: pointer; }
 .up-msg { position: absolute; inset: auto 0 0 0; background: rgba(192,57,43,.9); color: #fff; font-size: .7rem; padding: .2rem .3rem; max-height: 60%; overflow: auto; }
 .up-batches { margin: 0; padding-left: 1.1rem; }
+tr.click { cursor: pointer; }
+.chart.goal .zs { font-size: 12px; font-weight: 600; }
 @media print { .top, .bar-actions { display: none; } body { background: #fff; } .card { box-shadow: none; } }
 /* compact entry tables: inputs stay close to their labels on wide screens */
 .entry table.t { width: auto; min-width: min(100%, 520px); }
