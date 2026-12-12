@@ -31,5 +31,67 @@
     "until_hour": 24
   },
   "past_leagues": [],
-  "player_positions": {}
+  "player_positions": {
+    "Benjamin Traub": [
+      "RL",
+      "RM",
+      "RR"
+    ],
+    "Max Dengler": [
+      "RM",
+      "RR"
+    ],
+    "Micha Roth": [
+      "RL",
+      "RM",
+      "RR"
+    ],
+    "Nikita Drozd": [
+      "RA",
+      "LA"
+    ],
+    "Tom Unterberg": [
+      "RL",
+      "RR"
+    ],
+    "Daniel Hirsch": "KM",
+    "Marvin Wohlfahrt": "RR",
+    "Florian Krahl": "TW",
+    "Janis Goretzki": "TW",
+    "Jim Weinacht": [
+      "RM",
+      "RR",
+      "RL"
+    ],
+    "Luca Ricking": "LA",
+    "Elias Zinßer": "RL",
+    "Jan Rixe": "KM",
+    "Tom Langner": "RA",
+    "Yannik Spindler": [
+      "RR",
+      "RL"
+    ],
+    "Lars Knauseder": "TW",
+    "Philipp Rose": [
+      "RL",
+      "RM",
+      "RR",
+      "KM"
+    ],
+    "Kevin Traub": "KM",
+    "Konstantin Weissert": [
+      "RL",
+      "RR",
+      "RM"
+    ],
+    "Elias Dengler": [
+      "LA",
+      "RL"
+    ],
+    "Matthias Rinker": [
+      "RL",
+      "RR",
+      "KM"
+    ]
+  }
 }
