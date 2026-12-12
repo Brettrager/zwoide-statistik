@@ -148,7 +148,7 @@ table.t { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-
 .court .lines { fill: none; stroke: var(--text-3); stroke-width: 1.5; }
 
 /* Bars in tables */
-.mbar { display: flex; height: 10px; border-radius: 4px; overflow: hidden; min-width: 90px; gap: 2px; }
+.mbar { display: flex; height: 10px; border-radius: 4px; overflow: hidden; min-width: 56px; gap: 2px; }
 .mbar span { display: block; height: 100%; }
 .rate { display: inline-flex; align-items: center; gap: .4rem; }
 .rate i { display: inline-block; height: 8px; border-radius: 4px; background: var(--s1); }
@@ -187,3 +187,7 @@ dialog input[type=password], dialog input[type=text] { width: 100%; font: inheri
   .entry table.t td.l, .entry table.t th.l { min-width: 0; }
   .entry .dim.small { display: none; }
 }
+
+.court.click .zclick { cursor: pointer; }
+.court .zclick:hover .zone { filter: brightness(1.12); }
+.top { scroll-margin: 0; } #pl-card { scroll-margin-top: 80px; }
