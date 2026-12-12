@@ -12,6 +12,7 @@ linked from Handballstatistik.
 | Positions (Tor/Gehalten/Fehlwurf), team TF/Ballgewinn, goalkeepers, per player Gehalten/Fehlwurf/TF/BG | Entered in the app (`#/erfassen`) from the paper Spielbogen → `data/manual/<gID>.json` |
 | 2024/25, 2025/26 | One-time import from the Excel tracker → `data/history/*.json` |
 | Opponent shot sheets (photos) | Uploaded in the app (`#/bogen`, linked from Erfassen) to the **private** repo `Brettrager/zwoide-bogen` under `inbox/<timestamp>/`, resized to max. 2800 px JPEG. Read by Claude in a session; the photos never go into this public repo |
+| Opponent shots (digitised sheets) | `data/shots/<game key>.json`: per shot jersey no., situation (`A`/`R`/`F`, `m7`), result (`goal`/`save`/`miss`), position `x`,`y` (0–1 inside the goal as drawn on the sheet; outside = miss), optional `type` (Heber/Dreher) and `unsure`. Shown on the opponent page (3×3 zones) |
 
 The team's report totals are authoritative for goals; the team totals for TF and Ballgewinn are
 authoritative, and player values can add up to less ("nicht zugeordnet").
