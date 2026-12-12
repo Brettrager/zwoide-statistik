@@ -176,6 +176,19 @@ dialog input[type=password], dialog input[type=text] { width: 100%; font: inheri
 .seg button { font: inherit; font-size: .85rem; padding: .35rem .7rem; border: none; background: var(--surface); color: var(--text-2); cursor: pointer; }
 .seg button.on { background: var(--brand-2); color: #fff; }
 .empty { padding: 2rem 1rem; text-align: center; color: var(--text-2); }
+.up #up-note { width: 100%; font: inherit; font-size: 16px; padding: .55rem; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--text); margin-top: .25rem; }
+.up label.btn { display: inline-block; }
+.up-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: .5rem; margin-top: .9rem; }
+.up-item { position: relative; aspect-ratio: 3 / 4; border-radius: 8px; overflow: hidden; border: 1px solid var(--line); background: var(--bg); }
+.up-item img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.up-item.work img { opacity: .5; }
+.up-item.ok { border-color: #2e8b57; }
+.up-item.err { border-color: #c0392b; }
+.up-st { position: absolute; left: .3rem; bottom: .3rem; background: rgba(0,0,0,.6); color: #fff; border-radius: 999px; font-size: .8rem; min-width: 1.4rem; text-align: center; padding: 0 .3rem; }
+.up-st:empty { display: none; }
+.up-x { position: absolute; right: .25rem; top: .25rem; width: 1.7rem; height: 1.7rem; border-radius: 50%; border: none; background: rgba(0,0,0,.6); color: #fff; font-size: .85rem; cursor: pointer; }
+.up-msg { position: absolute; inset: auto 0 0 0; background: rgba(192,57,43,.9); color: #fff; font-size: .7rem; padding: .2rem .3rem; max-height: 60%; overflow: auto; }
+.up-batches { margin: 0; padding-left: 1.1rem; }
 @media print { .top, .bar-actions { display: none; } body { background: #fff; } .card { box-shadow: none; } }
 /* compact entry tables: inputs stay close to their labels on wide screens */
 .entry table.t { width: auto; min-width: min(100%, 520px); }

@@ -719,7 +719,7 @@ function emptyModel(g) {
 function viewErfassen() {
   const games = D.games.filter(g => g.source === 'report').slice().reverse();
   const open = games.filter(g => !g.manual);
-  return `<div class="page-head"><div><h1>Statistik erfassen</h1><div class="muted small">Spiele mit Spielbericht · Tore, 7m und Strafen kommen automatisch</div></div>${tokenChip()}</div>
+  return `<div class="page-head"><div><h1>Statistik erfassen</h1><div class="muted small">Spiele mit Spielbericht · Tore, 7m und Strafen kommen automatisch</div></div><div class="chips"><a class="chip" href="#/bogen">📷 Wurfbögen hochladen</a>${tokenChip()}</div></div>
   ${open.length ? `<div class="notes" style="margin-bottom:1rem"><div class="note warn"><span class="i">!</span><span>${open.length} Spiel${open.length > 1 ? 'e' : ''} noch ohne eigene Werte</span></div></div>` : ''}
   <section class="card"><div class="games">${games.map(g => `<a class="game-row" href="#/erfassen/${enc(g.key)}"><div class="d">${fmtDate(g)}<br>Spieltag ${g.round}</div><div class="o">${g.home ? 'vs' : '@'} ${esc(g.opp)}</div><div class="sc">${score(g)} ${badge(g)}</div>${g.manual ? '<span class="st ok">✓ erfasst</span>' : '<span class="st warn">offen</span>'}${localStorage.getItem(draftKey(g.key)) ? '<span class="st warn" style="grid-column:2">Entwurf vorhanden</span>' : ''}</a>`).join('') || '<div class="empty">Noch keine Spielberichte</div>'}</div></section>`;
 }
@@ -847,7 +847,7 @@ function tokenDialog(thenSave) {
   d.innerHTML = `<form method="dialog"><h2>Zugang zum Speichern</h2>
   <p class="small">Gespeichert wird direkt im GitHub-Repository <b>${esc(owner)}/${esc(name)}</b>. Dafür braucht dieses Gerät einmalig einen persönlichen Zugangsschlüssel (fine-grained token). Er bleibt nur in diesem Browser.</p>
   <ol class="small"><li>Auf <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">github.com → Fine-grained token erstellen</a> anmelden.</li>
-  <li>Repository access: <b>Only select repositories</b> → <b>${esc(name)}</b>.</li><li>Permissions → Repository → <b>Contents: Read and write</b>.</li><li>Ablaufdatum z. B. Saisonende wählen, Token erzeugen und hier einfügen.</li></ol>
+  <li>Repository access: <b>Only select repositories</b> → <b>${esc(name)}</b>${D.scans_repo ? ` und <b>${esc(D.scans_repo.name)}</b> (für die Wurfbögen)` : ''}.</li><li>Permissions → Repository → <b>Contents: Read and write</b>.</li><li>Ablaufdatum z. B. Saisonende wählen, Token erzeugen und hier einfügen.</li></ol>
   <label class="small" for="tok">Token</label><input id="tok" type="password" autocomplete="off" placeholder="github_pat_…" value="">
   <p class="small muted" id="tokmsg"></p>
   <div class="row2" style="display:flex;gap:.5rem;justify-content:flex-end;flex-wrap:wrap">${localStorage.zw_token ? '<button class="btn" value="remove" id="tokrm">Zugang entfernen</button>' : ''}<button class="btn" value="cancel">Abbrechen</button><button class="btn primary" id="toksave" value="ok">Prüfen & speichern</button></div></form>`;
@@ -867,6 +867,109 @@ function tokenDialog(thenSave) {
 }
 function toast(msg, ms = 4000) { const t = $('#toast'); t.textContent = msg; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => t.hidden = true, ms); }
 
+/* ---------- shot sheet photos (private repo, read by Claude) ---------- */
+const UP = { items: [], note: '', busy: false };
+const MAX_SIDE = 2800;
+function viewBogen() {
+  const sr = D.scans_repo;
+  if (!sr) return '<div class="empty">Kein Repository für Wurfbögen eingerichtet</div>';
+  return `<div class="page-head"><div><div class="small"><a href="#/erfassen">← Erfassen</a></div><h1>Wurfbögen hochladen</h1><div class="muted small">Fotos der Gegner-Wurfbögen · privat gespeichert in ${esc(sr.owner)}/${esc(sr.name)}</div></div>${tokenChip()}</div>
+  <section class="card sec up">
+    <p class="small">Ein Foto pro Bogen: von oben, ganze Seite im Bild, gutes Licht. Mehrere Fotos auf einmal auswählen geht.</p>
+    <label class="btn primary" for="up-files">Fotos auswählen</label>
+    <input id="up-files" type="file" accept="image/*" multiple hidden>
+    <label class="small" for="up-note" style="display:block;margin-top:.9rem">Notiz (optional)</label>
+    <input id="up-note" type="text" autocomplete="off" placeholder="z. B. Schorndorf 24/25 Rückspiel" value="${esc(UP.note)}">
+    <div id="up-list" class="up-grid"></div>
+    <div class="bar-actions"><button class="btn primary" id="up-go" disabled>Hochladen</button><span class="small muted" id="up-state"></span></div>
+  </section>
+  <section class="card sec"><h2>Bereits hochgeladen</h2><div id="up-inbox" class="small muted">Lädt …</div></section>`;
+}
+function upList() {
+  const el = $('#up-list'); if (!el) return;
+  el.innerHTML = UP.items.map((it, i) => `<div class="up-item ${it.state}"><img src="${it.url}" alt=""><span class="up-st">${{ wait: '', work: '⏳', ok: '✓', err: '!' }[it.state]}</span>${it.state === 'wait' && !UP.busy ? `<button class="up-x" data-i="${i}" aria-label="Entfernen">✕</button>` : ''}${it.msg ? `<span class="up-msg">${esc(it.msg)}</span>` : ''}</div>`).join('');
+  const go = $('#up-go'), todo = UP.items.filter(x => x.state === 'wait' || x.state === 'err').length;
+  if (go) { go.disabled = UP.busy || !todo; go.textContent = todo ? `${todo} Foto${todo > 1 ? 's' : ''} hochladen` : 'Hochladen'; }
+}
+function scansApi(path) { const { owner, name } = D.scans_repo; return `https://api.github.com/repos/${owner}/${name}/contents/${path}`; }
+const ghHeaders = () => ({ Authorization: 'Bearer ' + localStorage.zw_token, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' });
+const scansNoAccess = () => `Der Zugang darf noch nicht in ${D.scans_repo.name} schreiben: auf github.com → Settings → Developer settings → Fine-grained tokens den Token öffnen, unter Repository access zusätzlich ${D.scans_repo.name} auswählen und speichern.`;
+async function upInbox() {
+  const el = $('#up-inbox'); if (!el) return;
+  if (!localStorage.zw_token) { el.innerHTML = 'Zum Hochladen und Anzeigen wird der Zugang gebraucht (🔑 oben).'; return; }
+  try {
+    const r = await fetch(scansApi('inbox') + '?t=' + Date.now(), { headers: ghHeaders(), cache: 'no-store' });
+    if (r.status === 404) {
+      const r2 = await fetch(scansApi('README.md'), { headers: ghHeaders(), cache: 'no-store' });
+      el.textContent = r2.ok ? 'Noch nichts hochgeladen.' : scansNoAccess(); return;
+    }
+    if (!r.ok) throw new Error('GitHub ' + r.status);
+    const dirs = (await r.json()).filter(x => x.type === 'dir').map(x => x.name).sort().reverse();
+    el.innerHTML = dirs.length ? `<div class="muted" style="margin-bottom:.4rem">Noch nicht ausgewertet: ${dirs.length} Upload${dirs.length > 1 ? 's' : ''}</div><ul class="up-batches">${dirs.map(d => `<li>${esc(d.replace(/^(\d{4})-(\d\d)-(\d\d)_(\d\d)(\d\d)(\d\d)$/, '$3.$2.$1 $4:$5'))}</li>`).join('')}</ul>` : 'Alles ausgewertet – nichts im Eingang.';
+  } catch (err) { el.textContent = 'Konnte den Eingang nicht laden: ' + err.message; }
+}
+function loadImg(file) {
+  return new Promise((res, rej) => { const img = new Image(); img.onload = () => res(img); img.onerror = () => rej(new Error('Bild nicht lesbar')); img.src = URL.createObjectURL(file); });
+}
+async function shrink(file) {
+  // Re-encode as JPEG (max MAX_SIDE px) – keeps handwriting readable, ~1 MB instead of 3–5 MB; falls back to the original file
+  try {
+    const img = await loadImg(file);
+    const s = Math.min(1, MAX_SIDE / Math.max(img.naturalWidth, img.naturalHeight));
+    const c = document.createElement('canvas'); c.width = Math.round(img.naturalWidth * s); c.height = Math.round(img.naturalHeight * s);
+    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+    URL.revokeObjectURL(img.src);
+    const blob = await new Promise(r => c.toBlob(r, 'image/jpeg', 0.85));
+    if (blob && blob.size > 50000) return { blob, ext: 'jpg' };
+  } catch (e) { /* fall through */ }
+  return { blob: file, ext: ((file.name.match(/\.(\w+)$/) || [])[1] || 'jpg').toLowerCase() };
+}
+const blobB64 = blob => new Promise((res, rej) => { const fr = new FileReader(); fr.onload = () => res(String(fr.result).split(',')[1]); fr.onerror = () => rej(fr.error); fr.readAsDataURL(blob); });
+async function scansPut(path, b64content, message) {
+  const r = await fetch(scansApi(path), { method: 'PUT', headers: ghHeaders(), body: JSON.stringify({ message, content: b64content, branch: D.scans_repo.branch }) });
+  if (r.ok) return;
+  if (r.status === 401) throw new Error('Zugang ungültig oder abgelaufen');
+  if (r.status === 403 || r.status === 404) throw new Error(scansNoAccess());
+  const j = await r.json().catch(() => ({})); throw new Error(j.message || 'GitHub ' + r.status);
+}
+async function upGo() {
+  if (!localStorage.zw_token) return tokenDialog();
+  const todo = UP.items.filter(x => x.state === 'wait' || x.state === 'err'); if (!todo.length) return;
+  UP.busy = true; upList();
+  const n = new Date(), p2 = v => String(v).padStart(2, '0');
+  const batch = `${n.getFullYear()}-${p2(n.getMonth() + 1)}-${p2(n.getDate())}_${p2(n.getHours())}${p2(n.getMinutes())}${p2(n.getSeconds())}`;
+  const st = $('#up-state'); let ok = 0, fatal = null;
+  if (UP.note.trim()) { try { await scansPut(`inbox/${batch}/notiz.txt`, b64(UP.note.trim() + '\n'), `Wurfbögen ${batch}: Notiz`); } catch (err) { fatal = err; } }
+  for (const [i, it] of todo.entries()) {
+    if (fatal) { it.state = 'err'; it.msg = ''; continue; }
+    it.state = 'work'; it.msg = ''; upList(); if (st) st.textContent = `Lädt ${i + 1} von ${todo.length} …`;
+    try {
+      const { blob, ext } = await shrink(it.file);
+      await scansPut(`inbox/${batch}/${p2(i + 1)}.${ext}`, await blobB64(blob), `Wurfbögen ${batch}: Foto ${i + 1}/${todo.length}`);
+      it.state = 'ok'; ok++;
+    } catch (err) { it.state = 'err'; it.msg = err.message; if (/Zugang/.test(err.message)) fatal = err; }
+    upList();
+  }
+  UP.busy = false;
+  if (st) st.textContent = '';
+  if (fatal) toast(fatal.message, 10000);
+  else toast(ok === todo.length ? `${ok} Foto${ok > 1 ? 's' : ''} hochgeladen ✓` : `${ok} von ${todo.length} hochgeladen – fehlgeschlagene nochmal versuchen`, 6000);
+  if (ok === todo.length) { UP.items = UP.items.filter(x => x.state !== 'ok'); UP.note = ''; const ni = $('#up-note'); if (ni) ni.value = ''; }
+  upList(); upInbox();
+}
+document.addEventListener('change', e => {
+  if (e.target.id !== 'up-files') return;
+  for (const f of e.target.files) UP.items.push({ file: f, url: URL.createObjectURL(f), state: 'wait', msg: '' });
+  e.target.value = ''; upList();
+});
+document.addEventListener('input', e => { if (e.target.id === 'up-note') UP.note = e.target.value; });
+document.addEventListener('click', e => {
+  const x = e.target.closest('.up-x');
+  if (x) { const it = UP.items.splice(+x.dataset.i, 1)[0]; if (it) URL.revokeObjectURL(it.url); upList(); return; }
+  if (e.target.id === 'up-go') upGo();
+});
+window.addEventListener('beforeunload', e => { if (UP.busy) { e.preventDefault(); e.returnValue = ''; } });
+
 /* ---------- tooltip ---------- */
 const tip = $('#tip');
 function showTip(el, x, y) { tip.innerHTML = el.getAttribute('data-tip'); tip.hidden = false; const r = tip.getBoundingClientRect(); tip.style.left = Math.min(window.innerWidth - r.width - 8, Math.max(8, x + 12)) + 'px'; tip.style.top = Math.max(8, y - r.height - 12) + 'px'; }
@@ -878,8 +981,8 @@ document.addEventListener('scroll', () => { tip.hidden = true; }, { passive: tru
 function render() {
   const h = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
   const [r, ...rest] = h.split('/'); const arg = rest.join('/');
-  const routes = { '': viewSaison, spiele: viewSpiele, spiel: () => viewSpiel(arg), spieler: () => arg ? viewPlayer(arg) : viewSpieler(), torhueter: viewTorhueter, wurfbild: viewWurfbild, gegner: () => arg ? viewGegnerDetail(arg) : viewGegner(), erfassen: () => arg ? viewEntry(arg) : viewErfassen() };
-  const nav = r === 'spiel' ? 'spiele' : (r || 'saison');
+  const routes = { '': viewSaison, spiele: viewSpiele, spiel: () => viewSpiel(arg), spieler: () => arg ? viewPlayer(arg) : viewSpieler(), torhueter: viewTorhueter, wurfbild: viewWurfbild, gegner: () => arg ? viewGegnerDetail(arg) : viewGegner(), erfassen: () => arg ? viewEntry(arg) : viewErfassen(), bogen: viewBogen };
+  const nav = r === 'spiel' ? 'spiele' : r === 'bogen' ? 'erfassen' : (r || 'saison');
   $$('#nav a').forEach(a => a.classList.toggle('on', a.dataset.r === nav));
   if (r !== 'erfassen' || !arg) { EM = null; EG = null; }
   const y = window.scrollY, same = render.last === h;
@@ -887,10 +990,11 @@ function render() {
   render.last = h;
   window.scrollTo(0, same ? y : 0);
   if (EM) entryUpdate();
+  if (r === 'bogen') { upList(); upInbox(); }
   document.title = 'Zwoide' + (r ? ' · ' + (nav.charAt(0).toUpperCase() + nav.slice(1)) : '');
 }
 window.addEventListener('hashchange', render);
-let rz; window.addEventListener('resize', () => { if (EM) return; clearTimeout(rz); rz = setTimeout(render, 200); });
+let rz; window.addEventListener('resize', () => { if (EM || location.hash.startsWith('#/bogen')) return; clearTimeout(rz); rz = setTimeout(render, 200); });
 $('#season').addEventListener('change', e => { S.season = e.target.value; localStorage.zw_season = S.season; render(); });
 
 fetch('data.json?v=' + (window.BUILD || Date.now()), { cache: 'no-cache' }).then(r => r.json()).then(data => {

@@ -11,6 +11,7 @@ linked from Handballstatistik.
 | Schedule, result, roster, goals, 7m, cards, 2-min, play-by-play | handball4all match report (automatic) |
 | Positions (Tor/Gehalten/Fehlwurf), team TF/Ballgewinn, goalkeepers, per player Gehalten/Fehlwurf/TF/BG | Entered in the app (`#/erfassen`) from the paper Spielbogen → `data/manual/<gID>.json` |
 | 2024/25, 2025/26 | One-time import from the Excel tracker → `data/history/*.json` |
+| Opponent shot sheets (photos) | Uploaded in the app (`#/bogen`, linked from Erfassen) to the **private** repo `Brettrager/zwoide-bogen` under `inbox/<timestamp>/`, resized to max. 2800 px JPEG. Read by Claude in a session; the photos never go into this public repo |
 
 The team's report totals are authoritative for goals; the team totals for TF and Ballgewinn are
 authoritative, and player values can add up to less ("nicht zugeordnet").
@@ -18,7 +19,7 @@ authoritative, and player values can add up to less ("nicht zugeordnet").
 ## How it updates
 
 - **Saving in the app** commits `data/manual/<gID>.json` through the GitHub API, using a fine-grained
-  token stored only in that browser (Contents: read and write, this repo only). The push starts the
+  token stored only in that browser (Contents: read and write, this repo and `zwoide-bogen` only). The push starts the
   workflow, so the site is updated after about 2 minutes.
 - **After every game**, the workflow checks every 5 minutes from kickoff + 75 min (`due_check.py`) and
   rebuilds as soon as the report is there. If there's still no report at kickoff + 2.5 h, the run fails

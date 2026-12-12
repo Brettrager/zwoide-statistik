@@ -12,6 +12,11 @@
     "name": "zwoide-statistik",
     "branch": "main"
   },
+  "scans_repo": {
+    "owner": "Brettrager",
+    "name": "zwoide-bogen",
+    "branch": "main"
+  },
   "handballstatistik_repo": "Brettrager/handballstatistik",
   "keepers": {
     "Lars": "Lars Knauseder",

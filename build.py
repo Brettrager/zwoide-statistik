@@ -327,7 +327,7 @@ def main() -> None:
     data = {
         "title": cfg["title"], "team": team, "season": cfg["season"], "built": datetime.now(TZ).isoformat(timespec="seconds"),
         "league": league["head"]["name"], "actualized": league["head"].get("actualized", ""),
-        "repo": cfg["repo"], "keepers": cfg.get("keepers", {}), "player_positions": cfg.get("player_positions", {}), "positions": POSITIONS, "gk_cats": GK_CATS,
+        "repo": cfg["repo"], "scans_repo": cfg.get("scans_repo"), "keepers": cfg.get("keepers", {}), "player_positions": cfg.get("player_positions", {}), "positions": POSITIONS, "gk_cats": GK_CATS,
         "games": sorted(games, key=lambda g: (g["season"], g.get("date") or "", g["round"])),
         "future": future, "standings": standings(league, team), "scout": scouting(league, team, args.hs),
     }
