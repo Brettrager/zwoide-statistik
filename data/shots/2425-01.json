@@ -5,7 +5,7 @@
  "photo": "archive/2024-25/2024-09-21_SG-Schorndorf-2_A.jpg",
  "read_by": "Claude",
  "read_on": "2026-12-12",
- "note": "Durchgestrichene Einträge weggelassen; ein eingekreister, überkritzelter 77 im Rückraum unten links ebenfalls (unklar).",
+ "note": "Durchgestrichene Einträge weggelassen. #1 auf #7 korrigiert (vom Nutzer geprüft).",
  "shots": [
   {
    "no": "77",
@@ -43,20 +43,18 @@
    "y": 0.21
   },
   {
-   "no": "1",
+   "no": "7",
    "sit": "R",
    "res": "goal",
    "x": 0.03,
-   "y": 0.5,
-   "unsure": "1 oder 7"
+   "y": 0.5
   },
   {
    "no": "7",
    "sit": "R",
    "res": "goal",
    "x": 0.03,
-   "y": 0.6,
-   "unsure": "7 oder 1"
+   "y": 0.6
   },
   {
    "no": "30",
@@ -177,8 +175,7 @@
    "sit": "F",
    "res": "save",
    "x": 0.27,
-   "y": 0.89,
-   "unsure": "13 oder 73"
+   "y": 0.89
   },
   {
    "no": "30",
@@ -207,8 +204,7 @@
    "sit": "F",
    "res": "save",
    "x": 0.71,
-   "y": 0.79,
-   "unsure": "13 oder 11"
+   "y": 0.79
   },
   {
    "no": "30",
@@ -238,8 +234,7 @@
    "sit": "F",
    "res": "goal",
    "x": 0.85,
-   "y": 0.95,
-   "unsure": "Zeichen daneben: 5 oder Bogen-Pfeil?"
+   "y": 0.95
   },
   {
    "no": "23",
@@ -260,8 +255,7 @@
    "sit": "F",
    "res": "goal",
    "x": 0.84,
-   "y": 1.03,
-   "unsure": "Zeichen daneben: 5 oder Bogen-Pfeil?"
+   "y": 1.03
   }
  ]
 }

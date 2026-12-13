@@ -701,20 +701,21 @@ const ZROW = ['oben', 'Mitte', 'unten'], ZCOL = ['links', 'Mitte', 'rechts'];
 const shotSit = s => s.m7 ? '7m' : s.sit;
 const shotZone = s => { const c = Math.min(2, Math.max(0, Math.floor(s.x * 3))), r = Math.min(2, Math.max(0, Math.floor(s.y * 3))); return r * 3 + c; };
 const zoneName = z => z === 4 ? 'Mitte' : `${ZROW[Math.floor(z / 3)]} ${ZCOL[z % 3]}`;
-const RES_NAME = { goal: 'Tor', save: 'Gehalten', miss: 'Vorbei' };
-// Goal as 3×3 boxes; each box lists the jersey numbers that threw there (one chip per number and result)
+// Goal as 3×3 boxes; each box lists the jersey numbers that threw there, coloured by situation.
+// Goal/saved/miss are not told apart here: the point is shot selection (misses count for the nearest box).
+const SIT_ORDER = ['A', 'R', 'F', '7m'];
 function goalGrid(shots) {
   const n = shots.length, Z = Array.from({ length: 9 }, () => []);
   shots.forEach(s => Z[shotZone(s)].push(s));
   const maxK = Math.max(1, ...Z.map(z => z.length));
-  const ord = { goal: 0, save: 1, miss: 2 };
   const cells = Z.map((list, z) => {
-    const g = list.filter(s => s.res === 'goal').length, m = new Map();
-    list.forEach(s => { const k = s.no + '|' + s.res; const e = m.get(k) || { no: s.no, res: s.res, n: 0, unsure: false, games: [] }; e.n++; e.unsure = e.unsure || !!s.unsure; e.games.push(s.game + (s.unsure ? ' (unsicher: ' + s.unsure + ')' : '')); m.set(k, e); });
-    const chips = [...m.values()].sort((a, b) => ord[a.res] - ord[b.res] || b.n - a.n || (parseInt(a.no) || 0) - (parseInt(b.no) || 0))
-      .map(e => `<span class="sc ${e.res}" ${tipAttr(`<b>#${esc(e.no)}</b> · ${RES_NAME[e.res]} ×${e.n}<br>${e.games.map(esc).join('<br>')}`)}>${esc(e.no)}${e.unsure ? '?' : ''}${e.n > 1 ? `<small>×${e.n}</small>` : ''}</span>`).join('');
-    return `<div class="gz" style="--a:${list.length ? (0.06 + 0.3 * list.length / maxK).toFixed(3) : 0}" ${tipAttr(`<b>${zoneName(z)}</b><br>${list.length} Würfe (${pct(list.length, n)}) · ${g} Tore · Quote ${pct(g, list.length)}`)}>
-      <div class="gz-h">${list.length ? `${g}/${list.length}` : ''}</div><div class="gz-c">${chips}</div></div>`;
+    const m = new Map();
+    list.forEach(s => { const sit = shotSit(s), k = s.no + '|' + sit; const e = m.get(k) || { no: s.no, sit, n: 0, goal: 0, save: 0, miss: 0, games: [] }; e.n++; e[s.res]++; e.games.push(s.game); m.set(k, e); });
+    const chips = [...m.values()].sort((a, b) => SIT_ORDER.indexOf(a.sit) - SIT_ORDER.indexOf(b.sit) || b.n - a.n || (parseInt(a.no) || 0) - (parseInt(b.no) || 0))
+      .map(e => `<span class="sc sit-${e.sit}" ${tipAttr(`<b>#${esc(e.no)}</b> · ${SIT_NAME[e.sit]} · ${e.n} Wurf${e.n > 1 ? 'e' : ''}<br>${[[e.goal, 'Tor'], [e.save, 'gehalten'], [e.miss, 'vorbei']].filter(x => x[0]).map(x => x[0] + ' ' + x[1]).join(', ')}<br>${[...new Set(e.games)].map(esc).join('<br>')}`)}>${esc(e.no)}${e.n > 1 ? `<small>×${e.n}</small>` : ''}</span>`).join('');
+    const g = list.filter(s => s.res === 'goal').length;
+    return `<div class="gz" style="--a:${list.length ? (0.06 + 0.3 * list.length / maxK).toFixed(3) : 0}" ${tipAttr(`<b>${zoneName(z)}</b><br>${list.length} Würfe (${pct(list.length, n)}) · davon ${g} Tore`)}>
+      <div class="gz-h">${list.length ? `${list.length} · ${pct(list.length, n)}` : ''}</div><div class="gz-c">${chips}</div></div>`;
   }).join('');
   return `<div class="goalgrid">${cells}</div>`;
 }
@@ -727,7 +728,7 @@ function oppShotsSection(c) {
   const all = [];
   games.forEach(g => {
     const names = new Map((g.opp_players || []).filter(p => p.no).map(p => [String(p.no), p.name]));
-    g.opp_shots.forEach(s => all.push({ ...s, name: names.get(String(s.no)) || '', game: `${shotGameDate(g)} ${g.home ? 'Heim' : 'Auswärts'} · ${SIT_NAME[shotSit(s)]}` }));
+    g.opp_shots.forEach(s => all.push({ ...s, name: names.get(String(s.no)) || '', game: `${shotGameDate(g)} ${g.home ? 'Heim' : 'Auswärts'}` }));
   });
   const kSit = 'shots-sit-' + c.club, kNo = 'shots-no-' + c.club;
   const sit = S.mode[kSit] || '', no = S.mode[kNo] || '';
@@ -735,8 +736,8 @@ function oppShotsSection(c) {
   const shown = bySit.filter(s => !no || s.no === no);
   const pm = new Map();
   for (const s of bySit) {
-    const e = pm.get(s.no) || { no: s.no, name: s.name, n: 0, goal: 0, save: 0, miss: 0, sit: { A: 0, R: 0, F: 0, '7m': 0 }, z: Array(9).fill(0), unsure: 0 };
-    e.n++; e[s.res]++; e.sit[shotSit(s)]++; e.z[shotZone(s)]++; if (s.unsure) e.unsure++; e.name = e.name || s.name; pm.set(s.no, e);
+    const e = pm.get(s.no) || { no: s.no, name: s.name, n: 0, goal: 0, save: 0, miss: 0, sit: { A: 0, R: 0, F: 0, '7m': 0 }, z: Array(9).fill(0) };
+    e.n++; e[s.res]++; e.sit[shotSit(s)]++; e.z[shotZone(s)]++; e.name = e.name || s.name; pm.set(s.no, e);
   }
   const pl = [...pm.values()].sort((a, b) => b.n - a.n || b.goal - a.goal);
   const pname = e => e.name ? esc(e.name) : cur.has(e.no) ? `<span class="dim" title="trägt diese Nummer in der Saison ${esc(D.season)}">${esc(cur.get(e.no))}*</span>` : '<span class="dim">–</span>';
@@ -754,11 +755,11 @@ function oppShotsSection(c) {
         <div class="pchips"><button class="chip${no ? '' : ' on'}" data-shotno="" data-club="${club}">Alle</button>${pl.map(e => `<button class="chip${no === e.no ? ' on' : ''}" data-shotno="${esc(e.no)}" data-club="${club}"><b>${esc(e.no)}</b> <span class="pc-n">${e.goal}/${e.n}</span></button>`).join('')}</div>
         <div class="small" style="margin:.5rem 0 .4rem"><b>${sel ? '#' + esc(no) + ' ' + (sel.name ? esc(sel.name) : cur.has(no) ? esc(cur.get(no)) + '*' : '') : 'Alle Spieler'}</b>${sit ? ' · ' + SIT_NAME[sit] : ''} · ${shown.length} Würfe, ${nT} Tore (${pct(nT, shown.length)})${sel && fav(sel) ? ' · meist ' + fav(sel) : ''}</div>
         ${goalGrid(shown)}
-        <div class="sc-legend small"><span class="sc goal">Nr</span> Tor <span class="sc save">Nr</span> gehalten <span class="sc miss">Nr</span> vorbei <span class="muted">· ×2 = zweimal · Feld oben links: Tore/Würfe · Ansicht wie auf dem Bogen</span></div>
+        <div class="sc-legend small">${SIT_ORDER.map(k => `<span class="sc sit-${k}">${SIT_NAME[k]}</span>`).join('')}<span class="muted">· ×2 = zweimal · alle Würfe (auch gehalten und vorbei)</span></div>
       </div>
       <div>
         <div class="tbl-wrap"><table class="t"><thead><tr><th>Nr</th><th class="l">Spieler</th><th>Würfe</th><th>Tore</th><th>Quote</th><th title="Außen / Rückraum / Frei / 7m">A/R/F/7m</th><th class="l">Lieblingsecke</th></tr></thead><tbody>
-        ${pl.map(e => `<tr class="${no === e.no ? 'ours ' : ''}click" data-shotno="${esc(e.no)}" data-club="${club}"><td><b>${esc(e.no)}</b>${e.unsure ? '<span class="dim" title="mindestens ein Eintrag unsicher gelesen">?</span>' : ''}</td><td class="l name">${pname(e)}</td><td>${e.n}</td><td><b>${e.goal}</b></td><td>${pct(e.goal, e.n)}</td><td class="dim">${['A', 'R', 'F', '7m'].map(k => e.sit[k] || '·').join('/')}</td><td class="l small">${fav(e)}</td></tr>`).join('')}
+        ${pl.map(e => `<tr class="${no === e.no ? 'ours ' : ''}click" data-shotno="${esc(e.no)}" data-club="${club}"><td><b>${esc(e.no)}</b></td><td class="l name">${pname(e)}</td><td>${e.n}</td><td><b>${e.goal}</b></td><td>${pct(e.goal, e.n)}</td><td class="dim">${['A', 'R', 'F', '7m'].map(k => e.sit[k] || '·').join('/')}</td><td class="l small">${fav(e)}</td></tr>`).join('')}
         </tbody></table></div>
         <div class="small muted">* = trägt die Nummer in der Saison ${esc(D.season)} (laut Spielberichten) – früher kann es ein anderer Spieler gewesen sein.</div>
         <h3 style="margin-top:1rem">Nach Situation</h3>
