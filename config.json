@@ -98,5 +98,12 @@
       "RR",
       "KM"
     ]
+  },
+  "report_overrides": {
+    "3583237": {
+      "guest": {
+        "15": "Lars Knauseder"
+      }
+    }
   }
 }

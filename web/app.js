@@ -423,6 +423,7 @@ function viewSpiel(key) {
       <a class="chip" href="#/gegner/${enc(g.opp_club)}">Alle Spiele gegen ${esc(shortOpp(g.opp))}</a>
     </div>
   </section>
+  ${(g.notes || []).length ? `<div class="notes" style="margin-top:1rem">${g.notes.map(t => `<div class="note info"><span class="i">i</span><span>${esc(t)}</span></div>`).join('')}</div>` : ''}
   ${m ? `<div style="margin-top:1rem">${notesHtml(checks(g, m))}</div>` : g.source === 'report' ? `<div class="notes" style="margin-top:1rem"><div class="note info"><span class="i">i</span><span>Für dieses Spiel sind noch keine eigenen Werte erfasst. Tore, 7m und Strafen stammen aus dem Spielbericht.</span></div></div>` : ''}
   <div class="kpis" style="margin-top:1rem">
     ${kpi('Wurfquote', gameShotRate(g) == null ? '–' : Math.round(gameShotRate(g)) + ' %')}

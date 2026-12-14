@@ -144,7 +144,27 @@ def apply_manual(game: dict, man: dict | None, aliases: dict) -> None:
         game.setdefault("warnings", []).append("Manuelle Werte für Spieler ohne Einsatz laut Bericht: " + ", ".join(stats))
 
 
-def build_report_game(g: dict, rep: dict, team: str, rnd: int, aliases: dict) -> dict:
+def apply_overrides(rep: dict, ov: dict | None) -> tuple[dict, dict]:
+    """Correct wrong names in a match report: {"home"|"guest": {"<shirt number>": "Correct Name"}}.
+    Returns the corrected report and {old name: new name} (also used for values saved under the old name)."""
+    if not ov:
+        return rep, {}
+    rep = json.loads(json.dumps(rep))
+    renamed = {}
+    for side, nums in ov.items():
+        for e in rep[side]["entries"]:
+            if not e["official"] and str(e["code"]) in nums:
+                renamed[e["name"]] = nums[str(e["code"])]
+                e["name"] = nums[str(e["code"])]
+        for ev in rep["events"]:
+            if ev["side"] == side and str(ev.get("number") or "") in nums:
+                ev["player"] = nums[str(ev["number"])]
+    return rep, renamed
+
+
+def build_report_game(g: dict, rep: dict, team: str, rnd: int, aliases: dict, overrides: dict | None = None) -> dict:
+    rep, renamed = apply_overrides(rep, (overrides or {}).get(str(g["sGID"])))
+    aliases = {**aliases, **renamed}
     side = "home" if is_ours(g["gHomeTeam"], team) else "guest"
     other = "guest" if side == "home" else "home"
     ko = kickoff(g)
@@ -170,7 +190,12 @@ def build_report_game(g: dict, rep: dict, team: str, rnd: int, aliases: dict) ->
     }
     game["opp_club"] = club_of(game["opp"])
     man_path = MANUAL / f"{game['key']}.json"
-    apply_manual(game, json.loads(man_path.read_text(encoding="utf-8")) if man_path.exists() else None, aliases)
+    man = json.loads(man_path.read_text(encoding="utf-8")) if man_path.exists() else None
+    for k in (man or {}).get("keepers", []):
+        k["name"] = renamed.get(k.get("name"), k.get("name"))
+    apply_manual(game, man, aliases)
+    if renamed:
+        game.setdefault("notes", []).append("Aufstellung korrigiert: " + ", ".join(f"{a} → {b}" for a, b in renamed.items()))
     return game
 
 
@@ -290,7 +315,7 @@ def main() -> None:
         ko = kickoff(g)
         rep = get_report(g, args.hs) if has_report(g) else None
         if rep:
-            games.append(build_report_game(g, rep, team, i, aliases))
+            games.append(build_report_game(g, rep, team, i, aliases, cfg.get("report_overrides")))
         elif ko:
             home = is_ours(g["gHomeTeam"], team)
             future.append({"key": str(g["gID"]), "round": i, "date": ko.strftime("%Y-%m-%d"), "time": ko.strftime("%H:%M"),
@@ -306,7 +331,7 @@ def main() -> None:
             continue
         for i, g in enumerate(our_games(pl, team), start=1):
             if has_report(g) and (rep := get_report(g, args.hs)):
-                games.append(build_report_game(g, rep, team, i, aliases))
+                games.append(build_report_game(g, rep, team, i, aliases, cfg.get("report_overrides")))
 
     for f in sorted(HISTORY.glob("*.json")):
         for hg in json.loads(f.read_text(encoding="utf-8"))["games"]:

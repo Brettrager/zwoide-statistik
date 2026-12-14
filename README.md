@@ -46,3 +46,10 @@ in the site), then put the new `season` and the new `league.lid` (in the handbal
 `lId=`) under `league`. If HC Winnenden 2 changes league, `short` changes too.
 
 Goalkeeper nicknames from the Excel data are mapped to full names under `keepers` in `config.json`.
+
+## Wrong names in a match report
+
+If the report lists the wrong player, add a correction to `config.json` under `report_overrides`:
+`{"<sGID>": {"home"|"guest": {"<shirt number>": "Correct Name"}}}` (the same format as in
+handballstatistik). Goals, penalties and events stay with the shirt number; values already saved
+under the old name move to the new one. The game view shows a note about the correction.
