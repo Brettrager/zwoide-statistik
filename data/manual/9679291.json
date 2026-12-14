@@ -60,6 +60,28 @@
      6
     ],
     "Frei": [
+     10,
+     2
+    ],
+    "7m": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "name": "Lars Knauseder",
+   "short": "Lars",
+   "cats": {
+    "Außen": [
+     1,
+     2
+    ],
+    "Rückraum": [
+     2,
+     1
+    ],
+    "Frei": [
      5,
      2
     ],
@@ -107,7 +129,7 @@
    "tf": 2,
    "bg": 0
   },
-  "Marvin Wohlfahrt": {
+  "Lars Knauseder": {
    "saved": 0,
    "miss": 0,
    "tf": 0,
@@ -157,5 +179,5 @@
   }
  },
  "source": "App",
- "updated": "2026-12-14T09:38:24.630Z"
+ "updated": "2026-12-14T09:42:52.778Z"
 }
