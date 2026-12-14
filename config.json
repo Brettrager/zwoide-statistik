@@ -33,7 +33,7 @@
     "first_check_min": 75,
     "alert_min": 150,
     "alert_window_min": 10,
-    "until_hour": 24
+    "max_days": 3
   },
   "past_leagues": [],
   "player_positions": {

@@ -6,7 +6,7 @@ on:
     - cron: "30 5 * * 1"       # Monday fallback: full rebuild
   push:
     branches: [main]
-    paths: ["data/manual/**", "data/history/**", "web/**", "build.py", "config.json", ".github/workflows/**"]
+    paths: ["data/manual/**", "data/history/**", "data/shots/**", "data/refresh.json", "web/**", "build.py", "config.json", ".github/workflows/**"]
   workflow_dispatch:           # "Run workflow" button
 
 permissions:

@@ -800,10 +800,26 @@ function emptyModel(g) {
 function viewErfassen() {
   const games = D.games.filter(g => g.source === 'report').slice().reverse();
   const open = games.filter(g => !g.manual);
+  const waiting = playedWithoutReport();
   return `<div class="page-head"><div><h1>Statistik erfassen</h1><div class="muted small">Spiele mit Spielbericht · Tore, 7m und Strafen kommen automatisch</div></div><div class="chips"><a class="chip" href="#/bogen">📷 Wurfbögen hochladen</a>${tokenChip()}</div></div>
   ${open.length ? `<div class="notes" style="margin-bottom:1rem"><div class="note warn"><span class="i">!</span><span>${open.length} Spiel${open.length > 1 ? 'e' : ''} noch ohne eigene Werte</span></div></div>` : ''}
+  ${waiting.length ? `<section class="card" style="margin-bottom:1rem"><div class="card-head"><h2>Spielbericht noch nicht geladen</h2><button class="btn primary" id="refresh-btn">Bericht jetzt laden</button></div>
+    <div class="games">${waiting.map(f => `<div class="game-row"><div class="d">${fmtDate(f)}<br>${f.time} Uhr</div><div class="o">${f.home ? 'vs' : '@'} ${esc(f.opp_full || f.opp)}</div><div class="sc dim">–:–</div><span class="st warn">wartet</span></div>`).join('')}</div>
+    <p class="small muted" style="margin:.6rem 0 0">Normalerweise kommt der Bericht automatisch. Mit dem Button wird die Seite sofort neu gebaut – in ca. 2 Minuten neu laden. Klappt es nicht, ist der Bericht bei handball4all noch nicht freigegeben.</p></section>` : ''}
   <section class="card"><div class="games">${games.map(g => `<a class="game-row" href="#/erfassen/${enc(g.key)}"><div class="d">${fmtDate(g)}<br>Spieltag ${g.round}</div><div class="o">${g.home ? 'vs' : '@'} ${esc(g.opp)}</div><div class="sc">${score(g)} ${badge(g)}</div>${g.manual ? '<span class="st ok">✓ erfasst</span>' : '<span class="st warn">offen</span>'}${localStorage.getItem(draftKey(g.key)) ? '<span class="st warn" style="grid-column:2">Entwurf vorhanden</span>' : ''}</a>`).join('') || '<div class="empty">Noch keine Spielberichte</div>'}</div></section>`;
 }
+// Games that should be over (kickoff + 75 min) but whose report is not in the published data yet
+const playedWithoutReport = () => (D.future || []).filter(f => f.date && f.time && new Date(`${f.date}T${f.time}:00`).getTime() + 75 * 60000 < Date.now());
+document.addEventListener('click', async e => {
+  if (e.target.id !== 'refresh-btn') return;
+  if (!localStorage.zw_token) return tokenDialog();
+  const btn = e.target; btn.disabled = true; btn.textContent = 'Wird angestoßen …';
+  try {
+    await ghPut('data/refresh.json', JSON.stringify({ requested: new Date().toISOString(), games: playedWithoutReport().map(f => f.key) }, null, 1) + '\n', 'Spielbericht laden (aus der App)');
+    btn.textContent = 'Angestoßen ✓';
+    toast('Neuer Build läuft – in ca. 2 Minuten die Seite neu laden.', 6000);
+  } catch (err) { btn.disabled = false; btn.textContent = 'Bericht jetzt laden'; toast('Fehlgeschlagen: ' + err.message, 8000); }
+});
 const tokenChip = () => `<button class="chip" id="tok-btn">${localStorage.zw_token ? '🔑 Zugang eingerichtet' : '🔑 Zugang einrichten'}</button>`;
 
 let EM = null, EG = null; // entry model + game
